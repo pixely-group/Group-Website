@@ -38,7 +38,7 @@ export const OFFICES: Office[] = [
     address: ["Zone Industrielle Rouiba", "Section 7, Groupe 338", "Rouiba, Algiers", "Algeria"],
     registration: { label: "RC", value: "16/00–1054407 B25" },
     phone: { display: "+213 (0) 5565 26391", tel: "+213556526391" },
-    email: "contact@pixely.dz",
+    email: "contact@pixely.uk",
     tz: "Africa/Algiers",
   },
 ];
@@ -50,11 +50,11 @@ export const OPERATOR = OFFICES[0];
 export const CONTACT_INBOX = "hello@pixely.com";
 
 /** The public address for questions about personal data and these documents. */
-export const PRIVACY_EMAIL = "contact@pixely.dz";
+export const PRIVACY_EMAIL = "contact@pixely.uk";
 
 /** When the legal documents were last revised, printed on each of them. */
 export const LEGAL_UPDATED = "11 October 2026";
 
 /** The site's public address: canonical URLs, Open Graph, the sitemap.
- *  pixely.com (bare) is redirected here by the host. */
-export const SITE_URL = "https://www.pixely.com";
+ *  www is the canonical host; bare pixely.uk serves the same site. */
+export const SITE_URL = "https://www.pixely.uk";

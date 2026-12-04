@@ -1,6 +1,6 @@
 import { OFFICES } from "@/lib/company";
 
-const MEDIA_EMAIL = "contact@pixely.dz";
+const MEDIA_EMAIL = "contact@pixely.uk";
 const algiers = OFFICES[0];
 
 /**

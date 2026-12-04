@@ -97,13 +97,13 @@ export default function PressPage() {
         index="04 — Media enquiries"
         titleLines={["Talk", "to us"]}
         lede="For interviews, briefings and anything this page does not answer,
-          write to contact@pixely.dz or use the contact form — it opens on
+          write to contact@pixely.uk or use the contact form — it opens on
           Press."
         actions={[
           { label: "Media enquiry", href: "/#contact-press" },
           {
-            label: "contact@pixely.dz",
-            href: "mailto:contact@pixely.dz",
+            label: "contact@pixely.uk",
+            href: "mailto:contact@pixely.uk",
             variant: "outline",
           },
         ]}
