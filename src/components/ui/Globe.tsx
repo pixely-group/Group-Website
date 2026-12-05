@@ -822,7 +822,7 @@ export default function Globe({ className }: { className?: string }) {
        room again.
 
        Boxes are measured once and cached. Reading offsetWidth here would be
-       twenty-three forced layouts every frame, and the text never changes, so
+       twenty-two forced layouts every frame, and the text never changes, so
        neither does the width. */
     const labelW = new Float32Array(CENTRES.length);
     const labelX = new Float32Array(CENTRES.length);
