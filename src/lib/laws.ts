@@ -41,8 +41,8 @@ export type Pillar = { value: string; label: string; body: string; laws: Law[] }
 export const PILLARS: Pillar[] = [
   {
     value: "Payments",
-    label: "Real time, not overnight",
-    body: "Person to person, business and merchant payments settle as they happen — not gathered into a nightly batch and cleared the next working day.",
+    label: "Settled in real time",
+    body: "Person to person, business and merchant payments settle as they happen, without waiting for a nightly batch to clear the next working day.",
     laws: [
       {
         no: "23-09",
@@ -80,7 +80,7 @@ export const PILLARS: Pillar[] = [
   {
     value: "Identity",
     label: "Proved once, trusted after",
-    body: "A person or a business proves who they are once — document, face and signature — and every service on the platform can rely on it after.",
+    body: "A person or a business proves who they are once, by document, face and signature, and every service on the platform can rely on it after.",
     laws: [
       {
         no: "15-04",
@@ -96,8 +96,8 @@ export const PILLARS: Pillar[] = [
   },
   {
     value: "Compliance",
-    label: "Regulatory-ready by construction",
-    body: "Anti-money-laundering checks, risk scoring and an audit trail run inside each transaction, rather than being reconciled after it.",
+    label: "Compliance built in",
+    body: "Anti-money-laundering checks, risk scoring and an audit trail run inside each transaction.",
     laws: [
       {
         no: "05-01",
@@ -131,7 +131,7 @@ export const PILLARS: Pillar[] = [
         made: "10 June 2018",
         gazette: { issue: 34, date: "10 June 2018", page: 10 },
         about:
-          "The protection of individuals in the processing of their personal data, overseen by a national authority — whose authorisation a transfer abroad requires (article 44).",
+          "The protection of individuals in the processing of their personal data, overseen by a national authority, whose authorisation a transfer abroad requires (article 44).",
         amended: {
           no: "25-11",
           year: "2025",

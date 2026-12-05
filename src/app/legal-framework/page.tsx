@@ -3,7 +3,6 @@ import type { Metadata } from "next";
 import CompanyCTA from "@/components/company/CompanyCTA";
 import CompanyHero from "@/components/company/CompanyHero";
 import LawLedger from "@/components/company/LawLedger";
-import LegalGlyph from "@/components/company/LegalGlyph";
 import { PILLARS } from "@/components/company/laws";
 import {
   FeatureGrid,
@@ -14,7 +13,7 @@ import {
 export const metadata: Metadata = {
   title: "Pixely — Legal framework",
   description:
-    "The Algerian laws and regulation the Pixely platform is built for — payments, identity, compliance and personal data — each linked to its text in the Journal Officiel.",
+    "The Algerian laws and regulation the Pixely platform is built for, across payments, identity, compliance and personal data, each linked to its text in the Journal Officiel.",
 };
 
 /**
@@ -38,14 +37,13 @@ export default function LegalFrameworkPage() {
         serif="Algerian law"
         titleClassName="text-[clamp(2.3rem,8.5vw,9rem)]"
         lede="Money, identity, commerce and personal data each have their law in
-          Algeria. The platform is designed around them — and every text is
+          Algeria. The platform is designed around them. Each text is
           named here, with what it governs and a link to the page of the
           official gazette where it begins."
         actions={[
           { label: "Talk to us", href: "/#contact-platform" },
           { label: "About Pixely", href: "/about", variant: "outline" },
         ]}
-        aside={<LegalGlyph />}
       />
 
       {PILLARS.map((pillar, i) => (
@@ -71,7 +69,7 @@ export default function LegalFrameworkPage() {
           items={[
             {
               label: "The official text",
-              body: "Every link opens the Journal Officiel of the République Algérienne — the official gazette — in its French edition, at the page where the text begins.",
+              body: "Every link opens the Journal Officiel of the République Algérienne (the official gazette) in its French edition, at the page where the text begins.",
             },
             {
               label: "Amendments",

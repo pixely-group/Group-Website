@@ -38,15 +38,23 @@ const HOLD = 2800;
 /** A beat on the empty line before the next word starts. */
 const TURNAROUND = 420;
 
-export default function RotatingWord({ className }: { className?: string }) {
+/** `words` replaces the default cycle. Pass a constant list (declared
+ *  outside the component), since the effect below depends on it. */
+export default function RotatingWord({
+  className,
+  words = WORDS,
+}: {
+  className?: string;
+  words?: readonly string[];
+}) {
   const [index, setIndex] = useState(0);
-  const [text, setText] = useState<string>(WORDS[0]);
+  const [text, setText] = useState<string>(words[0]);
   const [deleting, setDeleting] = useState(false);
   const reduced = useReducedMotion();
 
   useEffect(() => {
     if (reduced) return;
-    const word = WORDS[index];
+    const word = words[index];
     const atFull = !deleting && text === word;
     const atEmpty = deleting && text === "";
 
@@ -62,17 +70,17 @@ export default function RotatingWord({ className }: { className?: string }) {
       if (atFull) setDeleting(true);
       else if (atEmpty) {
         setDeleting(false);
-        setIndex((i) => (i + 1) % WORDS.length);
+        setIndex((i) => (i + 1) % words.length);
       } else if (deleting) setText((t) => t.slice(0, -1));
       else setText(word.slice(0, text.length + 1));
     }, wait);
 
     return () => window.clearTimeout(id);
-  }, [text, deleting, index, reduced]);
+  }, [text, deleting, index, reduced, words]);
 
   /* Standing: a full word on show and nothing moving. The only state in
      which the caret blinks — the same rule the logo keeps. */
-  const standing = reduced || (!deleting && text === WORDS[index]);
+  const standing = reduced || (!deleting && text === words[index]);
 
   /* The h1 carries an aria-label, so what a screen reader gets is the whole
      sentence with the first word — the typing is decoration on a line that
@@ -83,7 +91,7 @@ export default function RotatingWord({ className }: { className?: string }) {
           ordinary space is trimmed at the end of a line box — so halfway
           through typing "your way" the space would vanish and the caret
           would step back over it. */}
-      <span>{(reduced ? WORDS[0] : text).replace(" ", "\u00a0")}</span>
+      <span>{(reduced ? words[0] : text).replace(" ", "\u00a0")}</span>
       {/* The full stop doubles as the caret. Drawn rather than set: a period
           in this face is small and slanted, and this mark has to end a line
           of display caps and be seen blinking from across the page. */}

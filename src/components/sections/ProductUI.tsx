@@ -57,7 +57,7 @@ export default function ProductUI() {
   return (
     <div
       data-product-frame
-      className="relative w-full min-w-[880px] rounded-(--radius-panel) border border-ink/10 bg-[#f7f5f0] text-ink shadow-[0_60px_120px_-60px_rgba(10,10,11,0.5)]"
+      className="relative w-[1040px] rounded-(--radius-panel) border border-ink/10 bg-[#f7f5f0] text-ink shadow-[0_60px_120px_-60px_rgba(10,10,11,0.5)]"
       role="img"
       aria-label="Pixely treasury workspace: accounts, payments, FX and controls in one view"
     >
@@ -65,7 +65,7 @@ export default function ProductUI() {
         {/* — Sidebar */}
         <aside
           data-panel="sidebar"
-          className="flex w-[196px] shrink-0 flex-col justify-between rounded-l-[calc(var(--radius-panel)-1px)] border-r border-ink/8 bg-[#fbfaf7] p-4"
+          className="flex w-[180px] shrink-0 flex-col justify-between rounded-l-[calc(var(--radius-panel)-1px)] border-r border-ink/8 bg-[#fbfaf7] p-4"
         >
           <div>
             <div className="flex items-center gap-2 px-1">
@@ -124,7 +124,7 @@ export default function ProductUI() {
           </div>
 
           <div
-            className="grid grid-cols-[minmax(0,1fr)_272px]"
+            className="grid grid-cols-[minmax(0,1fr)_300px]"
             style={{ transformStyle: "preserve-3d" }}
           >
             <div className="min-w-0 p-4" style={{ transformStyle: "preserve-3d" }}>
@@ -185,10 +185,10 @@ export default function ProductUI() {
                         data-row={tx.ref}
                         className="border-b border-ink/5 last:border-0"
                       >
-                        <td className="py-[7px] pl-3.5 font-medium">
+                        <td className="py-[7px] pr-3 pl-3.5 font-medium whitespace-nowrap">
                           {tx.party}
                         </td>
-                        <td className="font-mono text-[10px] text-ink/50">
+                        <td className="pr-3 font-mono text-[10px] whitespace-nowrap text-ink/50">
                           {tx.ref}
                         </td>
                         <td>
@@ -197,13 +197,13 @@ export default function ProductUI() {
                           </span>
                         </td>
                         <td
-                          className={`type-mono pr-0 text-right text-[11px] font-medium ${
+                          className={`type-mono pr-0 text-right text-[11px] font-medium whitespace-nowrap ${
                             tx.negative ? "text-ink/75" : "text-positive"
                           }`}
                         >
                           {tx.amount}
                         </td>
-                        <td className="py-[7px] pr-3.5 pl-4">
+                        <td className="py-[7px] pr-3.5 pl-4 whitespace-nowrap">
                           <StatusChip status={tx.status} />
                         </td>
                       </tr>
@@ -281,12 +281,24 @@ export default function ProductUI() {
                   Event stream
                   <span className="inline-block size-1.5 animate-pulse rounded-full bg-signal" />
                 </p>
-                <div className="space-y-1.5 font-mono text-[8.5px] leading-relaxed whitespace-pre text-bone/65">
-                  {EVENTS.map((line) => (
-                    <p key={line} data-event-line>
-                      {line}
-                    </p>
-                  ))}
+                {/* Each line is an id and an event, then the account it
+                    touched, set at the two ends of the row. Printed as one
+                    padded string it ran past the panel and was cut off
+                    mid-word. */}
+                <div className="space-y-1.5 font-mono text-[8.5px] leading-relaxed text-bone/65">
+                  {EVENTS.map((line) => {
+                    const [event, account] = line.split(/\s{2,}/);
+                    return (
+                      <p
+                        key={line}
+                        data-event-line
+                        className="flex justify-between gap-3 whitespace-nowrap"
+                      >
+                        <span>{event}</span>
+                        <span className="text-bone/45">{account}</span>
+                      </p>
+                    );
+                  })}
                 </div>
               </div>
             </div>

@@ -94,7 +94,7 @@ export default function FinalCTA() {
             data-cta-fade
             className="max-w-md text-[0.98rem] leading-relaxed text-(--muted)"
           >
-            Talk to the people building it, not a sales script. Tell us what
+            You will be talking to the people building it. Tell us what
             you need to move, verify or screen, and we will show you where the
             platform is and how it fits.
           </p>
@@ -115,7 +115,7 @@ export default function FinalCTA() {
           {[
             /* What can be said without promising anything not yet built:
                the scope, the place, and the way in. */
-            ["One platform", "Payments, identity, AI and compliance"],
+            ["One platform", "Identity, AI, compliance and payments"],
             ["Built in Algeria", "Designed and built in Algiers"],
             ["Developer access", "Ask for the sandbox and API reference"],
           ].map(([term, desc]) => (

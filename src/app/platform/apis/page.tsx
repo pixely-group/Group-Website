@@ -13,7 +13,7 @@ import HairlineFigure from "@/components/ui/HairlineFigure";
 export const metadata: Metadata = {
   title: "Pixely — APIs and SDKs",
   description:
-    "Developer-first APIs and SDKs for straightforward integration — accounts, payments, identity and webhooks behind one platform, with a sandbox to build against.",
+    "Developer-first APIs and SDKs for straightforward integration: accounts, payments, identity and webhooks behind one platform, with a sandbox to build against.",
 };
 
 /**
@@ -36,8 +36,8 @@ export default function APIsPage() {
         serif="Pixely"
         lede="Developer-first APIs and SDKs for straightforward integration:
           accounts, payments, identity checks and fraud screening behind one
-          platform, so a team builds its product rather than a stack of
-          providers."
+          platform, so your team does not have to integrate a provider for
+          each."
         figure={<HairlineFigure file="apis.js" name="modules" />}
         topic="platform"
         talk="Ask for the sandbox"
@@ -56,9 +56,9 @@ export default function APIsPage() {
 
       <ServiceBand
         index="02 — Built for builders"
-        title="The details that save a quarter."
-        lede="An API is judged in the week after the first call. These are
-          the parts the platform is designed around, so that week is short."
+        title="The details that shorten integration."
+        lede="These are the parts the platform is designed around, to keep
+          the week after the first call short."
         ground="bone"
       >
         <FeatureGrid
@@ -73,7 +73,7 @@ export default function APIsPage() {
             },
             {
               label: "Signed events",
-              body: "Webhooks for every state change, each one signed and replay-protected, so your system can trust what it hears.",
+              body: "Webhooks for every state change, each one signed and replay-protected, so your system can trust what it receives.",
             },
             {
               label: "Scoped keys",
@@ -94,8 +94,8 @@ export default function APIsPage() {
       <ServiceBand
         index="03 — How it runs"
         title="From a key to launch."
-        lede="Four movements, and the third one is ours as much as yours:
-          nothing goes live on the platform without a review."
+        lede="Four steps. We do the third with you: nothing goes live on the
+          platform without a review."
         ground="ink"
       >
         <FlowSteps

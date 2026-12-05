@@ -58,11 +58,12 @@ const PANEL_Z: Record<string, readonly [number, number, number, number]> = {
 const ANNOTATIONS = [
   { stage: 0, label: "Ledger — source of truth", pos: "-top-9 left-0" },
   { stage: 1, label: "Router — fastest clearing rail", pos: "-top-9 right-0" },
-  { stage: 2, label: "FX engine — 38 venues", pos: "-bottom-9 right-0" },
+  { stage: 2, label: "FX engine — quote locked", pos: "-bottom-9 right-0" },
   { stage: 3, label: "Policy engine — n-of-m approvals", pos: "-bottom-9 left-0" },
 ];
 
-const FRAME_WIDTH = 884;
+/** The workspace's drawn width; ProductUI is built to exactly this. */
+const FRAME_WIDTH = 1040;
 
 export default function ProductExperience() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -85,7 +86,12 @@ export default function ProductExperience() {
         scaler.style.height = "";
         return;
       }
-      const scale = Math.min(1, holder.clientWidth / FRAME_WIDTH);
+      /* Fitted to the column's width, and to the height the row leaves
+         under the heading: on a short screen width alone let it run over
+         the heading and off the foot of the screen. */
+      const row = holder.closest<HTMLElement>("[data-product-row]");
+      const room = row ? row.clientHeight / frame.offsetHeight : 1;
+      const scale = Math.min(1, holder.clientWidth / FRAME_WIDTH, room);
       scaler.style.transformOrigin = "left top";
       scaler.style.transform = `scale(${scale})`;
       scaler.style.height = `${frame.offsetHeight * scale}px`;
@@ -295,12 +301,15 @@ export default function ProductExperience() {
             </h2>
           </div>
           <p className="max-w-xs pb-1 text-[0.92rem] leading-relaxed text-(--muted)">
-            Accounts, payments, FX and controls in a single programmable
-            system — visible to the cent, auditable to the event.
+            Accounts, payments, FX and controls in one programmable system,
+            with a full audit trail.
           </p>
         </div>
 
-        <div className="flex flex-col gap-10 lg:min-h-0 lg:flex-1 lg:flex-row lg:items-center lg:gap-12">
+        <div
+          data-product-row
+          className="flex flex-col gap-10 lg:min-h-0 lg:flex-1 lg:flex-row lg:items-center lg:gap-12"
+        >
           {/* — Stage copy rail (pinned mode) / stage list (stacked mode) */}
           <div className="relative order-last flex shrink-0 gap-6 lg:order-none lg:w-[272px] lg:self-stretch">
             <div

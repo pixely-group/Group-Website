@@ -43,6 +43,57 @@ export const OFFICES: Office[] = [
   },
 ];
 
+/** When the company was founded, as the founder gave it. */
+export const FOUNDED = "December 2025";
+
+export type Person = {
+  name: string;
+  role: string;
+  /** What the person did to start or build the company, in one line. */
+  founded?: string;
+  /** Professional background, in one line. */
+  background?: string;
+  /** Where the person studied, one line per school. */
+  education?: string[];
+  /** Portrait, as a path under /public. */
+  photo?: string;
+};
+
+/**
+ * The people who lead the company, as the client gave them: the founder's
+ * name, title, founding date, background and education are his own
+ * statements, the last two as his November 2026 presentation prints them.
+ * Nothing here is inferred — a person is added when the client names them.
+ */
+export const TEAM: Person[] = [
+  {
+    name: "Amine Laissoub",
+    role: "Founder & CEO",
+    founded: `Pixely, in Algeria, ${FOUNDED}`,
+    background:
+      "Two decades designing and building digital products for some of the UK’s best-known companies",
+    education: [
+      "USTHB — Mechanical Engineer, 1995–2002",
+      "Bayes Business School, UK — MSc in Financial Technology and Innovation, 2022–2023",
+    ],
+    photo: "/team/amine-laissoub.jpg",
+  },
+];
+
+/**
+ * The core team, from the same presentation: each name with the title and
+ * the portrait it prints there, in the order it prints them.
+ */
+export const CORE_TEAM: Person[] = [
+  { name: "Lyes Terranti", role: "Tech Lead", photo: "/team/lyes-terranti.jpg" },
+  { name: "Abdelmounaim Bouakouk", role: "Backend Engineer", photo: "/team/abdelmounaim-bouakouk.jpg" },
+  { name: "Mohamed Boumendjel", role: "Frontend Engineer", photo: "/team/mohamed-boumendjel.jpg" },
+  { name: "Djawad Ayache", role: "Product Designer", photo: "/team/djawad-ayache.jpg" },
+  { name: "Rayane Benyoucef", role: "Software Engineer", photo: "/team/rayane-benyoucef.jpg" },
+  { name: "Reda Mouffok", role: "DevOps Engineer", photo: "/team/reda-mouffok.jpg" },
+  { name: "Kamel Ayache", role: "Technical Project Manager", photo: "/team/kamel-ayache.jpg" },
+];
+
 /** The company that operates the website and whose terms govern its use. */
 export const OPERATOR = OFFICES[0];
 

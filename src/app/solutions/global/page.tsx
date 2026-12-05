@@ -61,9 +61,8 @@ export default function GlobalPage() {
       <ServiceBand
         index="01 — What it is built to do"
         title="Built here, connected outward."
-        lede="Pixely does not reach Algeria from somewhere
-          else. It starts in Algeria and reaches out from it, to the markets its
-          businesses already trade with."
+        lede="Pixely starts in Algeria and reaches out from it, to the
+          markets its businesses already trade with."
         ground="bone"
       >
         <Markers
@@ -71,17 +70,17 @@ export default function GlobalPage() {
             {
               value: "Algeria",
               label: "Built here, for here",
-              body: "Designed around the dinar, the country's own rails and its own law, by a company in Algiers — not adapted to them afterwards.",
+              body: "Designed from the start around the dinar, the country's own rails and its own law, by a company in Algiers.",
             },
             {
               value: "Outward",
               label: "Corridors to trading partners",
-              body: "Every corridor runs to Algiers, so value can move between it and the markets Algerian businesses actually trade with.",
+              body: "Every corridor runs to Algiers, so value can move between it and the markets Algerian businesses trade with.",
             },
             {
               value: "One view",
               label: "Domestic and cross-border together",
-              body: "A payment at home and a payment abroad sit on the same platform and the same record, rather than in two systems that never meet.",
+              body: "A payment at home and a payment abroad sit on the same platform and the same record.",
             },
           ]}
         />
@@ -98,7 +97,7 @@ export default function GlobalPage() {
           steps={[
             {
               title: "Local accounts",
-              body: "Dinar accounts in Algeria, on the rails the country clears on — ARTS for real-time gross settlement, ATCI for interbank clearing.",
+              body: "Dinar accounts in Algeria, on the rails the country clears on: ARTS for real-time gross settlement, ATCI for interbank clearing.",
             },
             {
               title: "FX",
@@ -110,7 +109,7 @@ export default function GlobalPage() {
             },
             {
               title: "Records",
-              body: "Every leg of the journey on one record, so the domestic side and the foreign side tell the same story.",
+              body: "Every leg of the journey is on one record, so the domestic side and the foreign side agree.",
             },
           ]}
         />
@@ -120,8 +119,8 @@ export default function GlobalPage() {
         index="03 — The framework"
         title="Built around Algerian law."
         lede="The platform is designed around the texts that govern banking,
-          payments, commerce and data in Algeria — and the corridors run
-          inside them, not around them."
+          payments, commerce and data in Algeria, and the corridors
+          operate within them."
         ground="bone"
       >
         <FeatureGrid
@@ -136,7 +135,7 @@ export default function GlobalPage() {
             },
             {
               label: "Proved once",
-              body: "A business proves who it is once — registry, owners and signatories — and every corridor can rely on it after.",
+              body: "A business proves who it is once (registry, owners and signatories) and every corridor can rely on it after.",
             },
           ]}
         />

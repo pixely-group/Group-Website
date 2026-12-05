@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 
 import SolutionCTA from "@/components/solutions/SolutionCTA";
 import SolutionHero from "@/components/solutions/SolutionHero";
-import { FinanceGlyph } from "@/components/solutions/SolutionGlyphs";
 import { LAWS, LawList, Markers } from "@/components/solutions/parts";
 import {
   FeatureGrid,
@@ -15,7 +14,7 @@ import { topicHref } from "@/lib/contact";
 export const metadata: Metadata = {
   title: "Pixely — Financial teams",
   description:
-    "Close the month while the month is still running: every movement categorised, matched and exportable as it happens, so reconciliation becomes a property of the ledger rather than a monthly event.",
+    "Close the month while the month is still running: every movement categorised, matched and exportable as it happens, so reconciliation is done in the ledger throughout the month.",
 };
 
 /**
@@ -32,9 +31,7 @@ export default function FinancialTeamsPage() {
         serif="continuous"
         lede="Close the month while the month is still running. Every
           movement is categorised, matched and exportable as it happens, so
-          reconciliation becomes a property of the ledger rather than a
-          monthly event."
-        glyph={<FinanceGlyph />}
+          reconciliation is done in the ledger throughout the month."
         talk={{ label: "Talk to us", href: `/${topicHref("platform")}` }}
       />
 
@@ -50,7 +47,7 @@ export default function FinancialTeamsPage() {
           items={[
             {
               value: "Continuous",
-              label: "Reconciliation, not month-end",
+              label: "Reconciliation through the month",
               body: "The work that used to wait for the last week of the month is done a movement at a time, as the month goes.",
             },
             {
@@ -61,7 +58,7 @@ export default function FinancialTeamsPage() {
             {
               value: "Immutable",
               label: "An evidence trail for auditors",
-              body: "The record is added to, never rewritten — so what an auditor reads is what happened, not a version of it.",
+              body: "The record is added to and never rewritten, so an auditor reads what actually happened.",
             },
           ]}
         />
@@ -71,7 +68,7 @@ export default function FinancialTeamsPage() {
         index="02 — How it runs"
         title="From a movement to a close pack."
         lede="Four steps the ledger takes on its own, so the team's time goes
-          on the exceptions rather than on the ticking."
+          on the exceptions."
         ground="ink"
       >
         <FlowSteps
@@ -82,7 +79,7 @@ export default function FinancialTeamsPage() {
             },
             {
               title: "Categories",
-              body: "Each entry coded to your chart of accounts on arrival, not in a batch at the end.",
+              body: "Each entry is coded to your chart of accounts on arrival.",
             },
             {
               title: "Close pack",
@@ -90,7 +87,7 @@ export default function FinancialTeamsPage() {
             },
             {
               title: "Auditor access",
-              body: "Read-only access to the record itself, so the evidence is looked at where it lives rather than sent in copies.",
+              body: "Read-only access to the record itself, so auditors see the evidence where it is kept, with no copies to send.",
             },
           ]}
         />
@@ -99,8 +96,8 @@ export default function FinancialTeamsPage() {
       <ServiceBand
         index="03 — The record"
         title="The record is the evidence."
-        lede="An audit trail assembled after the fact is a story about what
-          happened. The platform keeps the thing itself."
+        lede="An audit trail is usually assembled after the fact. The
+          platform keeps the original record instead."
         ground="bone"
       >
         <FeatureGrid
@@ -120,7 +117,7 @@ export default function FinancialTeamsPage() {
             },
             {
               label: "Compliance in the transaction",
-              body: "Anti-money-laundering checks, risk scoring and the audit trail run inside each transaction, rather than being reconciled after it.",
+              body: "Anti-money-laundering checks, risk scoring and the audit trail run inside each transaction.",
             },
           ]}
         />
@@ -132,9 +129,9 @@ export default function FinancialTeamsPage() {
       <SolutionCTA
         index="04 — Get started"
         titleLines={["Close while", "it runs"]}
-        lede="Tell us how your team closes today — the banks, the ledger and
-          the spreadsheets in between — and we will show you how the platform
-          is built to carry it."
+        lede="Tell us how your team closes today: the banks, the ledger and
+          the spreadsheets in between. We will show you how the platform
+          is built to handle it."
         primary={{ label: "Talk to us", href: `/${topicHref("platform")}` }}
       />
     </ServiceShell>

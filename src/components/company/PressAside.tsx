@@ -20,7 +20,7 @@ export default function PressAside() {
         {MEDIA_EMAIL}
       </a>
       <p className="mt-6 max-w-[44ch] text-[0.95rem] leading-relaxed text-(--muted)">
-        For interviews, briefings and media enquiries — or choose Press on the
+        For interviews, briefings and media enquiries. Or choose Press on the
         contact form.
       </p>
       <figcaption className="type-label mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 text-(--faint)">

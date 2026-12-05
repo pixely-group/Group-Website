@@ -27,8 +27,8 @@ export default async function Profile() {
       </section>
       <p className="mt-5 max-w-[56ch] text-[0.85rem] leading-relaxed text-(--muted)">
         This is the identity your sign-in provider vouches for, exactly as it
-        arrived. Editing it here comes with accounts — a name changed on this
-        page has to have somewhere to be saved.
+        arrived. Editing it here comes with accounts, because a name changed on
+        this page needs somewhere to be saved.
       </p>
     </AccountShell>
   );

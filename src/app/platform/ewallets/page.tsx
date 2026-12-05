@@ -13,7 +13,7 @@ import HairlineFigure from "@/components/ui/HairlineFigure";
 export const metadata: Metadata = {
   title: "Pixely — eWallets",
   description:
-    "Secure digital wallets for individuals, businesses and institutions — opened on a proved identity, held on one ledger, and controlled from the hand that holds them.",
+    "Secure digital wallets for individuals, businesses and institutions, opened on a proved identity, held on one ledger and controlled by the person who holds them.",
 };
 
 /**
@@ -35,7 +35,7 @@ export default function EWalletsPage() {
         serif="everyone"
         lede="Secure digital wallets for individuals, businesses and
           institutions: opened on an identity proved once, held on the same
-          ledger that moves the payment, and controlled from the hand that
+          ledger that moves the payment, and controlled by the person who
           holds it."
         figure={<HairlineFigure file="ewallets.js" name="wallet" />}
         topic="platform"
@@ -53,7 +53,7 @@ export default function EWalletsPage() {
           items={[
             {
               label: "Individuals",
-              body: "Receive a salary, pay in a shop, send to family — a balance in the pocket and a record of every movement, without a branch visit to open it.",
+              body: "Receive a salary, pay in a shop, send to family, with a record of every movement and no branch visit to open it.",
             },
             {
               label: "Businesses",
@@ -61,7 +61,7 @@ export default function EWalletsPage() {
             },
             {
               label: "Institutions",
-              body: "Wallets issued at scale under your own name — for members, beneficiaries or customers — with disbursement by rule and a record you can audit.",
+              body: "Wallets issued at scale under your own name, for members, beneficiaries or customers, with disbursement by rule and a record you can audit.",
             },
           ]}
         />
@@ -69,10 +69,10 @@ export default function EWalletsPage() {
 
       <ServiceBand
         index="02 — In the hand"
-        title="Everything the money does, on one screen."
+        title="What the wallet does, on one screen."
         lede="This is the wallet the platform is built to put in people's
-          hands, and it is live — open a transaction, switch between wallets,
-          freeze the card."
+          hands, and you can try it here: open a transaction, switch between
+          wallets, freeze the card."
         ground="bone"
       >
         <div className="grid items-center gap-14 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-20">
@@ -92,11 +92,11 @@ export default function EWalletsPage() {
               },
               {
                 label: "A card in the wallet",
-                body: "Pay contactless or online from the wallet's balance, with the card's controls — freeze, spending limits, contactless — in the holder's own hands.",
+                body: "Pay contactless or online from the wallet's balance. The holder controls the card: freeze, spending limits, contactless.",
               },
               {
                 label: "Every movement, legible",
-                body: "Sent, received, pending or refused, each with who it was, what for and when — and a refusal says why rather than simply failing.",
+                body: "Sent, received, pending or refused, each with who it was, what for and when. A refusal says why.",
               },
             ]}
           />
@@ -106,16 +106,15 @@ export default function EWalletsPage() {
       <ServiceBand
         index="03 — How it runs"
         title="From a phone to a balance."
-        lede="Four movements, and the first is the one most wallets skip:
-          the holder is proved before the wallet exists, so everything after
-          can trust it."
+        lede="Four steps. The holder is proved before the wallet exists, so
+          every later step can rely on that proof."
         ground="ink"
       >
         <FlowSteps
           steps={[
             {
               title: "Prove",
-              body: "The holder is verified by the platform's identity layer — document, chip and face for a person, registry and owners for a business.",
+              body: "The holder is verified by the platform's identity layer: document, chip and face for a person, registry and owners for a business.",
             },
             {
               title: "Open",
@@ -127,7 +126,7 @@ export default function EWalletsPage() {
             },
             {
               title: "Spend",
-              body: "Pay, send or withdraw, every movement screened in its path and written to the same record the holder reads.",
+              body: "Pay, send or withdraw. Each movement is screened as it happens and written to the record the holder reads.",
             },
           ]}
         />
@@ -135,20 +134,20 @@ export default function EWalletsPage() {
 
       <ServiceBand
         index="04 — Secure by construction"
-        title="Safe is not a setting."
-        lede="The protections are not features a holder turns on. They are
-          how the wallet is built, underneath every balance on the platform."
+        title="How a wallet is protected."
+        lede="These protections are part of how every wallet on the platform
+          is built. The holder does not have to turn anything on."
         ground="bone"
       >
         <FeatureGrid
           items={[
             {
               label: "Bound to the device",
-              body: "A wallet answers to the handset it was opened on. A new device has to prove the holder again before it can move anything.",
+              body: "A wallet is tied to the handset it was opened on. A new device has to prove the holder again before it can move anything.",
             },
             {
               label: "Limits and velocity",
-              body: "Per-payment and per-period limits, and the pattern of payments itself, checked before anything moves rather than after.",
+              body: "Per-payment and per-period limits, and the pattern of payments itself, checked before anything moves.",
             },
             {
               label: "Fraud in the path",
@@ -160,7 +159,7 @@ export default function EWalletsPage() {
             },
             {
               label: "An append-only ledger",
-              body: "Every balance is the sum of entries nobody can edit — hash-linked and kept under dual control, so the history is the history.",
+              body: "Every balance is the sum of entries nobody can edit. They are hash-linked and kept under dual control.",
             },
             {
               label: "Data kept in Algeria",

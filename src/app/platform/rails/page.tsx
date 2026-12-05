@@ -4,7 +4,6 @@ import LawList, { LAWS } from "@/components/platform/LawList";
 import PlatformCTA from "@/components/platform/PlatformCTA";
 import PlatformHero from "@/components/platform/PlatformHero";
 import Register from "@/components/platform/Register";
-import { RailsGlyph } from "@/components/platform/glyphs";
 import {
   FlowSteps,
   ServiceBand,
@@ -14,7 +13,7 @@ import {
 export const metadata: Metadata = {
   title: "Pixely — Rails",
   description:
-    "The rails the Pixely platform is designed to work with — ARTS for real-time gross settlement, ATCI for interbank clearing, SWIFT for cross-border, card schemes and book transfers — and one instruction that finds the right one.",
+    "The rails the Pixely platform is designed to work with: ARTS for real-time gross settlement, ATCI for interbank clearing, SWIFT for cross-border, card schemes and book transfers. One instruction is routed to the right one.",
 };
 
 /**
@@ -33,18 +32,16 @@ export default function RailsPage() {
         eyebrow="Platform — Rails"
         title="Every rail,"
         serif="routed"
-        lede="Value settles on Algeria's own rails and the roads that leave
+        lede="Money settles on Algeria's own rails and the roads that leave
           the country. The platform is designed to work with each of them,
-          and to choose between them — one instruction in, the right rail
-          out."
-        glyph={<RailsGlyph />}
+          and to choose the right one for each instruction."
         primary={{ label: "Partner with us", href: "/#contact-partnerships" }}
         secondary={{ label: "See the ledger", href: "/platform/ledger" }}
       />
 
       <ServiceBand
         index="01 — The rails"
-        title="Where value finally settles."
+        title="Where the money settles."
         lede="The roads money travels in and out of Algeria, and the one that
           never leaves the platform."
         ground="bone"
@@ -55,7 +52,7 @@ export default function RailsPage() {
               index: "ARTS",
               name: "Real-time gross settlement",
               spec: "Domestic · DZD · one by one",
-              note: "Large-value and urgent payments settled individually, in real time, between banks — the rail for the transfer that cannot wait for a batch.",
+              note: "Large-value and urgent payments settled individually, in real time, between banks: the rail for a transfer that cannot wait for a batch.",
             },
             {
               index: "ATCI",
@@ -67,7 +64,7 @@ export default function RailsPage() {
               index: "SWIFT",
               name: "Cross-border",
               spec: "International · foreign currency",
-              note: "The road for money that leaves or enters the country — the supplier abroad, the payment from a corridor.",
+              note: "For money that leaves or enters the country, such as a supplier abroad or a payment from a corridor.",
             },
             {
               index: "Card",
@@ -95,9 +92,9 @@ export default function RailsPage() {
 
       <ServiceBand
         index="02 — Routing"
-        title="One instruction, the right rail."
-        lede="You say what should happen. The platform is built to decide how
-          — which rail, at what moment — and to tell you when it has."
+        title="The platform picks the rail."
+        lede="You say what should happen. The platform is built to decide
+          which rail and at what moment, and to tell you when it has."
         ground="ink"
       >
         <FlowSteps
@@ -108,7 +105,7 @@ export default function RailsPage() {
             },
             {
               title: "Route",
-              body: "Amount, urgency, currency and destination decide the rail — real-time settlement, clearing, card, cross-border or book.",
+              body: "Amount, urgency, currency and destination decide the rail: real-time settlement, clearing, card, cross-border or book.",
             },
             {
               title: "Settle",

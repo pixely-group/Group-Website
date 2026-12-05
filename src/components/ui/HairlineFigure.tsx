@@ -99,6 +99,7 @@ export default function HairlineFigure({
   file,
   name,
   delay = 0,
+  solo = false,
   className = "",
 }: {
   /** The figure's file in public/hairline, e.g. "payments.js". */
@@ -112,6 +113,14 @@ export default function HairlineFigure({
    * first answers arrive as a sequence, not all on the same beat.
    */
   delay?: number;
+  /**
+   * A figure that stands on its own rather than in a row: it mounts the
+   * moment it is seen and leaves the row's count alone. The home page's
+   * hero holds one, and without this it would start the count that the six
+   * in Core services stagger themselves against, a whole page before they
+   * come into view, and they would all arrive at once.
+   */
+  solo?: boolean;
   className?: string;
 }) {
   const stageRef = useRef<HTMLDivElement>(null);
@@ -146,6 +155,10 @@ export default function HairlineFigure({
       ([entry]) => {
         if (!entry.isIntersecting) return;
         seen.disconnect();
+        if (solo) {
+          mount();
+          return;
+        }
         const now = performance.now();
         firstSeen ||= now;
         const wait = still ? 0 : firstSeen + delay - now;
@@ -165,7 +178,7 @@ export default function HairlineFigure({
       stage.removeAttribute("data-in");
       if (--live === 0) firstSeen = 0;
     };
-  }, [file, name, delay]);
+  }, [file, name, delay, solo]);
 
   // Decorative: the service's name and note beside it carry the meaning.
   return <div ref={stageRef} aria-hidden className={`hairline-figure ${className}`} />;

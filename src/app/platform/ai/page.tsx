@@ -13,7 +13,7 @@ import HairlineFigure from "@/components/ui/HairlineFigure";
 export const metadata: Metadata = {
   title: "Pixely — AI services",
   description:
-    "Fraud detection, intelligent automation and AI-assisted decisioning, run in the path of the transaction — so fraud is caught before the money leaves.",
+    "Fraud detection, intelligent automation and AI-assisted decisioning, run in the path of the transaction, so fraud is caught before the money leaves.",
 };
 
 /**
@@ -34,9 +34,8 @@ export default function AIPage() {
         title="Fraud stops"
         serif="in flight"
         lede="Fraud detection, intelligent automation and AI-assisted
-          decisioning, running on the same platform that moves the payment —
-          so a decision is made in the path of the transaction rather than
-          after it."
+          decisioning, running on the same platform that moves the payment,
+          so each decision is made in the path of the transaction."
         figure={<HairlineFigure file="ai.js" name="chat" />}
         topic="platform"
       />
@@ -44,10 +43,9 @@ export default function AIPage() {
       <ServiceBand
         index="01 — Fraud detection"
         title="Fraud caught before the money leaves."
-        lede="A fraud report that arrives the next morning describes money
-          that has already gone. On Pixely the scoring sits between the
-          request and the rail, so the answer comes while there is still
-          something to stop."
+        lede="A fraud report the next morning is too late to stop the
+          payment. On Pixely the scoring sits between the request and the
+          rail, so the answer comes while the payment can still be stopped."
         ground="ink"
       >
         <div className="grid gap-12 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-16">
@@ -56,27 +54,27 @@ export default function AIPage() {
             items={[
               {
                 label: "Transaction scoring",
-                body: "Every payment is judged against the payer's own history — the amount, the payee, the hour, the place — before it is routed.",
+                body: "Before it is routed, every payment is judged against the payer's own history: the amount, the payee, the hour, the place.",
               },
               {
                 label: "Behaviour and device",
                 body: "How a session moves, which device it comes from and whether that device has been tampered with all count toward the same score.",
               },
               {
-                label: "Networks, not just payments",
-                body: "Money mules and rings show up in the shape of who pays whom. The platform reads that shape across accounts, not one payment at a time.",
+                label: "Networks across accounts",
+                body: "Money mules and rings show up in the pattern of who pays whom. The platform reads that pattern across accounts.",
               },
               {
                 label: "One view of the person",
                 body: "The signals from onboarding travel with the account, so the fraud model knows what identity verification already saw.",
               },
               {
-                label: "Reasons, not just scores",
-                body: "Every hold and every refusal carries the signals that drove it, in words a reviewer and a regulator can both read.",
+                label: "Reasons with every score",
+                body: "Every hold and refusal carries the signals that drove it, in words a reviewer and a regulator can both read.",
               },
               {
                 label: "Your rules, in the loop",
-                body: "Scores feed your policy rather than replacing it: allow, hold for review or refuse, decided by thresholds you set and can change.",
+                body: "Scores feed your policy, and your policy decides: allow, hold for review or refuse, by thresholds you set and can change.",
               },
             ]}
           />
@@ -103,7 +101,7 @@ export default function AIPage() {
 
       <ServiceBand
         index="02 — Intelligent automation"
-        title="The work nobody should do by hand."
+        title="Routine finance work, automated."
         lede="Much of what a finance operation does all day is reading,
           matching and sorting. The platform is built to do that part, so
           people spend their time on the cases that need judgement."
@@ -125,7 +123,7 @@ export default function AIPage() {
             },
             {
               label: "Cases routed",
-              body: "Alerts arrive at the right reviewer with the evidence already gathered — the account, the history, the signals and what they mean.",
+              body: "Alerts arrive at the right reviewer with the evidence already gathered: the account, the history, the signals and what they mean.",
             },
             {
               label: "Questions answered",
@@ -141,10 +139,9 @@ export default function AIPage() {
 
       <ServiceBand
         index="03 — How a decision is made"
-        title="AI-assisted, never unaccountable."
-        lede="Four movements, and the last one keeps the rest honest: every
-          decision the platform helps make can be explained, reviewed and
-          corrected."
+        title="Decisions a person can review."
+        lede="Four steps. Every decision the platform helps make can be
+          explained, reviewed and corrected."
         ground="ink"
       >
         <FlowSteps
@@ -159,7 +156,7 @@ export default function AIPage() {
             },
             {
               title: "Decide",
-              body: "Your policy turns the score into an outcome — allow, hold or refuse — in the same call, before the rail.",
+              body: "Your policy turns the score into an outcome (allow, hold or refuse) in the same call, before the rail.",
             },
             {
               title: "Review",

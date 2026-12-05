@@ -69,14 +69,14 @@ const plexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Pixely — AI-powered fintech platform",
+  title: "Pixely — AI identity verification and fraud prevention",
   description:
-    "Pixely combines payments, digital identity and artificial intelligence into one platform — secure transactions, trusted verification and intelligent financial services, built for Algeria.",
+    "Pixely verifies identity and prevents fraud with artificial intelligence, and brings both together with payments in one platform built for Algeria.",
   metadataBase: new URL(SITE_URL),
   openGraph: {
-    title: "Pixely — AI-powered fintech platform",
+    title: "Pixely — AI identity verification and fraud prevention",
     description:
-      "Payments, digital identity and AI in one platform, built for Algeria.",
+      "AI identity verification and fraud prevention, with payments, in one platform built for Algeria.",
     type: "website",
   },
 };

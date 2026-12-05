@@ -110,7 +110,7 @@ export default function Manifesto() {
         >
           A payment is <em className="type-serif">data</em>. So is an{" "}
           <em className="type-serif">identity</em>. In Algeria both still move
-          through paper, branches and waiting — proved once, then proved again
+          through paper, branches and waiting, and an identity is proved again
           for every institution that asks. We are building the platform where
           both move at the speed of the{" "}
           <em className="type-serif">network</em>.

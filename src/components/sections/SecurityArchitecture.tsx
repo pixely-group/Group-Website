@@ -779,9 +779,9 @@ export default function SecurityArchitecture() {
             </h2>
           </div>
           <p className="max-w-sm pb-2 text-[0.95rem] leading-relaxed text-(--muted)">
-            Security here is structural, not a feature. Every tap, transfer and
+            Security is built into the path a payment takes. Every tap, transfer and
             top-up crosses all five layers in order, and any one of them can
-            refuse. Below is a real authorisation making the trip.
+            refuse. Below is an example authorisation going through them.
           </p>
         </div>
 
@@ -1260,8 +1260,8 @@ export default function SecurityArchitecture() {
               In this illustration, four layers of ours are budgeted at{" "}
               <span className="type-mono text-(--fg)">4.5 ms</span> and the
               card scheme takes the other{" "}
-              <span className="type-mono text-(--fg)">179.5</span>. Refusing is
-              the cheap part — which is the whole argument for doing it here.
+              <span className="type-mono text-(--fg)">179.5</span>. Our checks
+              are the quick part, so a payment can be refused before it leaves.
             </p>
             <div className="text-right">
               <p className="type-label text-(--faint)">Verdict</p>

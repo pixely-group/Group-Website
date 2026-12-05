@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 
 import PlatformCTA from "@/components/platform/PlatformCTA";
 import PlatformHero from "@/components/platform/PlatformHero";
-import { NetworkGlyph } from "@/components/platform/glyphs";
 import {
   FeatureGrid,
   FlowSteps,
@@ -13,7 +12,7 @@ import {
 export const metadata: Metadata = {
   title: "Pixely — Network",
   description:
-    "The network the Pixely platform is being built on: payments, identity, intelligence and compliance on one fabric, sharing one identity, one ledger and one set of rules.",
+    "How the Pixely platform is being built: payments, identity, intelligence and compliance as one network, sharing one identity, one ledger and one set of rules.",
 };
 
 /**
@@ -31,10 +30,8 @@ export default function NetworkPage() {
         title="Every service,"
         serif="connected"
         lede="Payments, identity, intelligence and compliance are being built
-          as one network rather than four products side by side — so a
-          payment, the person behind it, the decision on it and the record
-          of it all travel the same fabric."
-        glyph={<NetworkGlyph />}
+          as one network, so a payment, the person behind it, the decision
+          on it and the record of it all go through the same system."
         primary={{ label: "Talk to us", href: "/#contact-platform" }}
         secondary={{ label: "See the rails", href: "/platform/rails" }}
       />
@@ -42,9 +39,8 @@ export default function NetworkPage() {
       <ServiceBand
         index="01 — Four services, one fabric"
         title="What the network carries."
-        lede="Each service is a stop on the same network. None of them is
-          bolted on afterwards, and none of them talks to another through a
-          side door."
+        lede="Each service is a stop on the same network. They are built
+          together, and they talk to each other through it."
         ground="bone"
       >
         <FeatureGrid
@@ -52,7 +48,7 @@ export default function NetworkPage() {
           items={[
             {
               label: "Payments",
-              body: "Person to person, business to business, and merchant collection — settled as they happen rather than gathered into a nightly batch and cleared the following working day.",
+              body: "Person to person, business to business, and merchant collection, settled as they happen.",
             },
             {
               label: "Identity",
@@ -60,11 +56,11 @@ export default function NetworkPage() {
             },
             {
               label: "Intelligence",
-              body: "Fraud detection, intelligent automation and AI-assisted decisioning run on the same platform that moves the payment, so a decision is made in the path of the transaction rather than after it.",
+              body: "Fraud detection, intelligent automation and AI-assisted decisioning run on the same platform that moves the payment, so a decision is made during the transaction.",
             },
             {
               label: "Compliance",
-              body: "Compliance, risk management and audit-ready reporting are properties of the platform rather than a reporting layer assembled afterwards. New services inherit them instead of re-implementing them.",
+              body: "Compliance, risk management and audit-ready reporting are built into the platform, and new services inherit them.",
             },
           ]}
         />
@@ -72,10 +68,9 @@ export default function NetworkPage() {
 
       <ServiceBand
         index="02 — What it shares"
-        title="Built once, relied on everywhere."
-        lede="A network earns the name by what its stops hold in common. Four
-          things are built once, underneath every service, and every service
-          reads from them."
+        title="Four things every service shares."
+        lede="Four things are built once, underneath every service, and
+          every service reads from them."
         ground="ink"
       >
         <FeatureGrid
@@ -83,19 +78,19 @@ export default function NetworkPage() {
           items={[
             {
               label: "One identity",
-              body: "A person or a business is proved once and carried as an attestation. The next service asks the attestation, not the person — onboarding stops repeating itself.",
+              body: "A person or a business is proved once and carried as an attestation. The next service reads the attestation, so nobody is onboarded twice.",
             },
             {
               label: "One ledger",
-              body: "Every movement on every service is written to the same append-only, hash-linked record. There is one account of what happened, not a reconciliation between several.",
+              body: "Every movement on every service is written to the same append-only, hash-linked record, so there is one account of what happened.",
             },
             {
               label: "One policy engine",
-              body: "Limits, merchant rules, velocity and approvals are set once and enforced in the path of every transaction, on whichever service it started.",
+              body: "Limits, merchant rules, velocity and approvals are set once and enforced on every transaction, on whichever service it started.",
             },
             {
               label: "One event stream",
-              body: "Every posting, approval and settlement is announced as an event, so each service — and your own systems — hears what happened as it happens.",
+              body: "Every posting, approval and settlement is announced as an event, so each service, and your own systems, can follow what happened as it happens.",
             },
           ]}
         />
@@ -103,16 +98,16 @@ export default function NetworkPage() {
 
       <ServiceBand
         index="03 — A payment across it"
-        title="One trip, every stop."
+        title="A transfer, stop by stop."
         lede="What a single transfer is designed to meet on its way through
-          the network — each stop in the path, none of them after it."
+          the network. Each check runs during the transfer itself."
         ground="bone"
       >
         <FlowSteps
           steps={[
             {
               title: "Initiated",
-              body: "A signed, scoped request arrives from an app, a merchant or an API call — the same front door for every service.",
+              body: "A signed, scoped request arrives from an app, a merchant or an API call, through the same entry point for every service.",
             },
             {
               title: "Proved",
@@ -120,11 +115,11 @@ export default function NetworkPage() {
             },
             {
               title: "Decided",
-              body: "Fraud signals, anti-money-laundering checks and your policy are scored in the path, before anything moves.",
+              body: "Fraud signals, anti-money-laundering checks and your policy are scored before anything moves.",
             },
             {
               title: "Settled",
-              body: "The payment leaves on the right rail and the ledger records it — with the evidence of every stop attached.",
+              body: "The payment leaves on the right rail and the ledger records it, with the evidence of every stop attached.",
             },
           ]}
         />

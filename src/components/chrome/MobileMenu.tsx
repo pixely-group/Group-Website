@@ -5,6 +5,7 @@ import { gsap } from "@/lib/gsap";
 import { useLenis } from "@/components/chrome/SmoothScroll";
 import MagneticButton from "@/components/ui/MagneticButton";
 import { SIGN_IN_OPEN } from "@/lib/auth-trigger";
+import { OFFICES } from "@/lib/company";
 import { columnFor, linkHref } from "@/lib/menu";
 import {
   NAV_GEOMETRY,
@@ -494,10 +495,10 @@ export default function MobileMenu({
       </nav>
       <div className="mx-6 flex items-end justify-between border-t border-(--line) pt-6 sm:mx-10">
         <div data-menu-meta className="type-label text-(--muted)">
-          © 2026 Pixely.
+          © {new Date().getFullYear()} Pixely.
         </div>
         <div data-menu-meta className="type-label text-(--muted)">
-          hello@pixely.com
+          {OFFICES[0].email}
         </div>
       </div>
     </div>

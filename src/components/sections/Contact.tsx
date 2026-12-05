@@ -41,7 +41,7 @@ const shape = (sent: Fields): Partial<Record<FieldKey, string>> => {
   if (!sent.email.trim()) out.email = "Enter an email address we can reply to.";
   if (!sent.country) out.country = "Choose your country.";
   const len = sent.message.trim().length;
-  if (len < MIN) out.message = len ? `A little more, please — ${MIN - len} more character${MIN - len === 1 ? "" : "s"}.` : "Tell us what you need.";
+  if (len < MIN) out.message = len ? `A little more, please: ${MIN - len} more character${MIN - len === 1 ? "" : "s"}.` : "Tell us what you need.";
   return out;
 };
 

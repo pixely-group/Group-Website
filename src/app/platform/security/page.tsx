@@ -4,7 +4,6 @@ import LawList, { LAWS } from "@/components/platform/LawList";
 import PlatformCTA from "@/components/platform/PlatformCTA";
 import PlatformHero from "@/components/platform/PlatformHero";
 import Register from "@/components/platform/Register";
-import { SecurityGlyph } from "@/components/platform/glyphs";
 import {
   FeatureGrid,
   ServiceBand,
@@ -14,7 +13,7 @@ import {
 export const metadata: Metadata = {
   title: "Pixely — Security",
   description:
-    "Security on the Pixely platform is structural: five layers — application, identity, policy, ledger and rails — stand between intent and settlement, and any one of them can refuse.",
+    "Security on the Pixely platform is structural: five layers (application, identity, policy, ledger and rails) stand between intent and settlement, and any one of them can refuse.",
 };
 
 /**
@@ -32,10 +31,9 @@ export default function SecurityPage() {
         eyebrow="Platform — Security"
         title="Security is"
         serif="structural"
-        lede="Not a feature added at the end. Every tap, transfer and top-up
-          is designed to cross five layers in order — application, identity,
-          policy, ledger, rails — and any one of them can refuse."
-        glyph={<SecurityGlyph />}
+        lede="Every tap, transfer and top-up is designed to cross five layers
+          in order: application, identity, policy, ledger, rails. Any one of
+          them can refuse."
         primary={{ label: "Talk to us", href: "/#contact-platform" }}
         secondary={{ label: "See the ledger", href: "/platform/ledger" }}
       />
@@ -44,8 +42,8 @@ export default function SecurityPage() {
         index="01 — Five layers"
         title="Between intent and settlement."
         lede="A request meets the layers in this order. Each one checks one
-          thing, stamps it, and passes the request down — or stops it where
-          it stands."
+          thing, stamps it, and either passes the request down or stops it
+          there."
         ground="bone"
       >
         <Register
@@ -96,23 +94,23 @@ export default function SecurityPage() {
           items={[
             {
               label: "Any layer can refuse",
-              body: "Defence in depth, literally: a request has to satisfy every layer, and the first one that says no ends the trip. Nothing under it is ever reached.",
+              body: "Defence in depth: a request has to satisfy every layer, and the first one that refuses stops it. Nothing under that layer is reached.",
             },
             {
-              label: "Refusing is the cheap part",
-              body: "The platform's own layers sit before the rail, so a request that should not settle is stopped before it costs anyone a settlement — or a reversal.",
+              label: "Refused before the rail",
+              body: "The platform's own layers sit before the rail, so a request that should not settle is stopped before it costs anyone a settlement or a reversal.",
             },
             {
               label: "Least privilege",
-              body: "Keys are scoped to what they are for, devices are bound to the people who hold them, and card credentials stay in the vault rather than in the call.",
+              body: "Keys are scoped to what they are for, devices are bound to the people who hold them, and card credentials stay in the vault, outside the call.",
             },
             {
-              label: "The user holds a lever",
+              label: "The user's own controls",
               body: "Policy includes the user's own: a card frozen in the app is refused at the policy layer, before the scheme is ever asked.",
             },
             {
               label: "Evidence attached",
-              body: "Every verdict — pass or refuse — is written to the ledger with the layer that gave it, so a decision can always be explained after the fact.",
+              body: "Every verdict, pass or refuse, is written to the ledger with the layer that gave it, so a decision can always be explained after the fact.",
             },
             {
               label: "Dual control on the money",
@@ -144,11 +142,11 @@ export default function SecurityPage() {
             },
             {
               law: LAWS.aml,
-              note: "Anti-money-laundering checks, risk scoring and an audit trail, run inside each transaction rather than reconciled after it.",
+              note: "Anti-money-laundering checks, risk scoring and an audit trail, run inside each transaction.",
             },
             {
               law: LAWS.esignature,
-              note: "Electronic signature and certification — the basis for signing what a person proves and approves.",
+              note: "Electronic signature and certification, the basis for signing what a person proves and approves.",
             },
           ]}
         />

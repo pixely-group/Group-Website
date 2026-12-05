@@ -394,7 +394,7 @@ export default function Privacy() {
       title="Privacy notice"
       lede={
         <p>
-          What this website collects, why, who sees it and for how long — and
+          What this website collects, why, who sees it and for how long, and
           what you can ask of us. It is short, because the website keeps
           almost nothing.
         </p>

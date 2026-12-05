@@ -3,7 +3,6 @@ import type { Metadata } from "next";
 import LedgerWorkspace from "@/components/platform/LedgerWorkspace";
 import PlatformCTA from "@/components/platform/PlatformCTA";
 import PlatformHero from "@/components/platform/PlatformHero";
-import { LedgerGlyph } from "@/components/platform/glyphs";
 import {
   FeatureGrid,
   FlowSteps,
@@ -14,7 +13,7 @@ import {
 export const metadata: Metadata = {
   title: "Pixely — Ledger",
   description:
-    "The ledger at the centre of the Pixely platform: append-only, hash-linked and under dual control — one record of every movement, built to be audited rather than reconciled.",
+    "The ledger at the centre of the Pixely platform: append-only, hash-linked and under dual control. One record of every movement, built to be audited.",
 };
 
 /**
@@ -32,19 +31,18 @@ export default function LedgerPage() {
         serif="recorded"
         lede="At the centre of the platform is one ledger: append-only,
           hash-linked and under dual control. It is designed to be the
-          record of what actually happened — one nobody can edit, and
-          anyone entitled to can verify."
-        glyph={<LedgerGlyph />}
+          record of what actually happened: nobody can edit it, and
+          anyone entitled to can verify it."
         primary={{ label: "Talk to us", href: "/#contact-platform" }}
         secondary={{ label: "Security", href: "/platform/security" }}
       />
 
       <ServiceBand
         index="01 — One ledger"
-        title="One ledger. Every movement."
+        title="One ledger for every movement."
         lede="Accounts, payments, FX and controls in a single programmable
-          system — visible to the cent, auditable to the event. This is the
-          workspace being built on top of it."
+          system, visible to the cent and auditable event by event. This is
+          the workspace being built on top of it."
         ground="bone"
       >
         <LedgerWorkspace />
@@ -53,7 +51,7 @@ export default function LedgerPage() {
       <ServiceBand
         index="02 — How it is built"
         title="A record nobody can edit."
-        lede="Three properties carry the weight, and the rest follow from
+        lede="The first three properties matter most. The rest follow from
           them."
         ground="ink"
       >
@@ -65,7 +63,7 @@ export default function LedgerPage() {
             },
             {
               label: "Hash-linked",
-              body: "Each entry carries the fingerprint of the one before it. Alter any entry and every link after it breaks — tampering is not hidden, it is evident.",
+              body: "Each entry carries the fingerprint of the one before it. Alter any entry and every link after it breaks, so tampering shows.",
             },
             {
               label: "Dual control",
@@ -73,15 +71,15 @@ export default function LedgerPage() {
             },
             {
               label: "Every event announced",
-              body: "Each posting is published as an event — credit posted, approval required, payment settled — for the platform's services and for your own systems.",
+              body: "Each posting is published as an event (credit posted, approval required, payment settled) for the platform's services and for your own systems.",
             },
             {
               label: "Attestations on the record",
-              body: "Identity results are written as signed attestations: who was proved, when, and by which checks — evidence a later decision can rely on.",
+              body: "Identity results are written as signed attestations: who was proved, when, and by which checks. A later decision can rely on them.",
             },
             {
               label: "Audit-ready by construction",
-              body: "Reporting reads from the ledger itself, not from a copy assembled afterwards. The audit trail is the record, not a summary of it.",
+              body: "Reporting reads from the ledger itself, so the audit trail and the record are the same thing.",
             },
           ]}
         />
@@ -90,7 +88,7 @@ export default function LedgerPage() {
       <ServiceBand
         index="03 — The life of an entry"
         title="Proposed, approved, written, proved."
-        lede="How a movement is designed to become a line in the ledger — and
+        lede="How a movement is designed to become a line in the ledger, and
           why it can be trusted once it is there."
         ground="bone"
       >
@@ -98,19 +96,19 @@ export default function LedgerPage() {
           steps={[
             {
               title: "Propose",
-              body: "A payment, a payroll run or a transfer between accounts is proposed — by a person, a rule or an API call.",
+              body: "A payment, a payroll run or a transfer between accounts is proposed by a person, a rule or an API call.",
             },
             {
               title: "Approve",
-              body: "Policy decides who must agree. Above the threshold, a second hand is required before anything is written.",
+              body: "Policy decides who must agree. Above the threshold, a second approver is required before anything is written.",
             },
             {
               title: "Post",
-              body: "The entry is appended and linked to the one before it. From here it can be reversed by a new entry, never edited.",
+              body: "The entry is appended and linked to the one before it. From here it can be reversed by a new entry but never edited.",
             },
             {
               title: "Prove",
-              body: "Anyone entitled to can walk the chain and confirm it is whole — the auditor, the regulator, or your own finance team.",
+              body: "Anyone entitled to can walk the chain and confirm it is whole: the auditor, the regulator, or your own finance team.",
             },
           ]}
         />
@@ -118,7 +116,7 @@ export default function LedgerPage() {
 
       <PlatformCTA
         index="04 — Get in touch"
-        titleLines={["Put it", "on the record"]}
+        titleLines={["Ask us about", "the ledger"]}
         lede="Talk to us about the ledger, the controls on it and how your
           own systems would read from it."
         primary={{ label: "Talk to us", href: "/#contact-platform" }}

@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 
 import SolutionCTA from "@/components/solutions/SolutionCTA";
 import SolutionHero from "@/components/solutions/SolutionHero";
-import { StartupsGlyph } from "@/components/solutions/SolutionGlyphs";
 import { Markers, ServiceFigures } from "@/components/solutions/parts";
 import {
   FlowSteps,
@@ -32,18 +31,16 @@ export default function StartupsPage() {
         serif="launched"
         lede="Launch a financial product on one integration. Accounts,
           payments, identity checks and fraud screening sit behind a single
-          API, so a team builds its product rather than a stack of
-          providers."
-        glyph={<StartupsGlyph />}
+          API, so your team can work on the product itself."
         talk={{ label: "Talk to us", href: `/${topicHref("platform")}` }}
       />
 
       <ServiceBand
         index="01 — What you build on"
-        title="One API, the whole platform."
+        title="One API for the whole platform."
         lede="A young product needs payments, somewhere to keep the money,
-          proof of who its users are and a watch for fraud. On Pixely they
-          are one integration, not four vendors and the glue between them."
+          proof of who its users are and a watch for fraud. On Pixely all
+          four come through one integration."
         ground="bone"
       >
         <Markers
@@ -51,17 +48,17 @@ export default function StartupsPage() {
             {
               value: "One API",
               label: "Payments, wallets, identity and AI",
-              body: "One set of keys, one way of doing things across every service. The service you add next year arrives through the same door as the first.",
+              body: "One set of keys and one set of conventions across every service. A service you add later uses the same integration as the first.",
             },
             {
               value: "Sandbox",
               label: "Simulated rails to build against",
-              body: "Every flow rehearsed end to end — the refusals and the delays included — before a real dinar moves.",
+              body: "Every flow can be tested end to end, refusals and delays included, before a real dinar moves.",
             },
             {
               value: "Built in",
               label: "KYC and AML from the first user",
-              body: "Identity verification and anti-money-laundering checks run inside the flow from day one, rather than being bolted on once the product starts to grow.",
+              body: "Identity verification and anti-money-laundering checks run inside the flow from day one.",
             },
           ]}
         />
@@ -78,11 +75,11 @@ export default function StartupsPage() {
           steps={[
             {
               title: "Accounts API",
-              body: "Users, wallets and accounts created from your own backend — the first call, and the one everything else hangs from.",
+              body: "Users, wallets and accounts are created from your own backend. This is the first call, and the rest depend on it.",
             },
             {
               title: "Sandbox",
-              body: "The platform's own endpoints and objects to build against, with none of the consequences.",
+              body: "The platform's own endpoints and objects to build against, with no real money involved.",
             },
             {
               title: "Test rails",
@@ -98,10 +95,9 @@ export default function StartupsPage() {
 
       <ServiceBand
         index="03 — What comes with it"
-        title="Six services, one integration."
-        lede="Everything a financial product is usually assembled from,
-          already assembled — and each one ready the day the product needs
-          it."
+        title="Six services on one integration."
+        lede="The parts a financial product is usually assembled from,
+          already put together. Add each one when the product needs it."
         ground="bone"
       >
         <ServiceFigures
@@ -110,7 +106,7 @@ export default function StartupsPage() {
               file: "payments.js",
               name: "payments",
               label: "Payments",
-              body: "Real-time payments, transfers and merchant collections, built to settle as they happen rather than in a nightly batch.",
+              body: "Real-time payments, transfers and merchant collections, built to settle as they happen.",
             },
             {
               file: "ewallets.js",
@@ -122,19 +118,19 @@ export default function StartupsPage() {
               file: "identity.js",
               name: "tablet",
               label: "Identity",
-              body: "Document, face and fraud signals checked in one pass, so a user is proved once and trusted after.",
+              body: "Document, face and fraud signals checked in one pass, so a user only has to be verified once.",
             },
             {
               file: "ai.js",
               name: "chat",
               label: "AI services",
-              body: "Fraud detection and AI-assisted decisioning in the path of the transaction, not in a report after it.",
+              body: "Fraud detection and AI-assisted decisioning that run inside the transaction.",
             },
             {
               file: "compliance.js",
               name: "vault",
               label: "Compliance",
-              body: "Risk management and audit-ready reporting that every service inherits instead of re-implementing.",
+              body: "Risk management and audit-ready reporting, shared by every service.",
             },
             {
               file: "apis.js",
@@ -150,7 +146,7 @@ export default function StartupsPage() {
         index="04 — Get started"
         titleLines={["Build your", "first product"]}
         lede="Tell us what you are building and we will talk through the
-          sandbox with you — or go straight to developer access for the API
+          sandbox with you. Or go straight to developer access for the API
           reference and documentation."
         primary={{ label: "Talk to us", href: `/${topicHref("platform")}` }}
         secondary={{ label: "Developer access", href: "/developers" }}

@@ -22,12 +22,12 @@ export default async function Settings() {
           </div>
         </section>
         <EmptyPanel label="Notifications">
-          What Pixely may email you about, and what it may not. Arrives with
-          the first thing worth notifying you of.
+          What Pixely may email you about, and what it may not. It arrives
+          when there is something to notify you of.
         </EmptyPanel>
         <EmptyPanel label="Security">
           Passkeys, sessions on other devices, and the audit trail of this
-          account. Built alongside real accounts, where they mean something.
+          account. These will be built alongside real accounts.
         </EmptyPanel>
       </div>
     </AccountShell>

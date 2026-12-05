@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 
 import SolutionCTA from "@/components/solutions/SolutionCTA";
 import SolutionHero from "@/components/solutions/SolutionHero";
-import { EnterprisesGlyph } from "@/components/solutions/SolutionGlyphs";
 import { Markers } from "@/components/solutions/parts";
 import {
   FeatureGrid,
@@ -34,13 +33,12 @@ export default function EnterprisesPage() {
           currencies and rails are brought into a single ledger with
           role-based control, while the banks you already work with stay
           connected underneath."
-        glyph={<EnterprisesGlyph />}
         talk={{ label: "Talk to us", href: `/${topicHref("platform")}` }}
       />
 
       <ServiceBand
         index="01 — What changes"
-        title="One ledger, every entity."
+        title="One ledger for every entity."
         lede="A group's money is usually spread across subsidiaries, banks
           and spreadsheets, and seen whole once a month. The platform is
           built to show it whole all the time."
@@ -51,17 +49,17 @@ export default function EnterprisesPage() {
             {
               value: "One ledger",
               label: "Across entities and currencies",
-              body: "Every subsidiary and every account written to the same ledger, so the group position is a reading rather than a consolidation.",
+              body: "Every subsidiary and account is written to one ledger, so the group position can be read directly, with no consolidation step.",
             },
             {
               value: "Real time",
-              label: "Cash visibility, not end of day",
-              body: "Balances move when the money moves. Treasury looks at the position as it stands, not as it stood at yesterday's close.",
+              label: "Cash visibility through the day",
+              body: "Balances update when the money moves. Treasury sees the position as it stands now.",
             },
             {
               value: "Roles",
               label: "Approvals that match your organisation",
-              body: "Who may see, prepare and release a payment follows the way your group is actually run — by entity, by amount, by role.",
+              body: "Who may see, prepare and release a payment is set by entity, by amount and by role, to match how your group is run.",
             },
           ]}
         />
@@ -69,10 +67,9 @@ export default function EnterprisesPage() {
 
       <ServiceBand
         index="02 — How it is set up"
-        title="Your organisation, modelled."
+        title="Modelled on your organisation."
         lede="Four pieces, each describing something the group already has.
-          The platform takes its shape from them rather than asking the
-          group to take the platform's."
+          The platform is configured from them."
         ground="ink"
       >
         <FlowSteps
@@ -87,7 +84,7 @@ export default function EnterprisesPage() {
             },
             {
               title: "ERP sync",
-              body: "Movements flow into the accounting system you already run, categorised, instead of being keyed in after the fact.",
+              body: "Categorised movements flow into the accounting system you already run, with nothing to key in by hand.",
             },
             {
               title: "Audit export",
@@ -99,21 +96,21 @@ export default function EnterprisesPage() {
 
       <ServiceBand
         index="03 — Underneath"
-        title="The banks stay. The view changes."
+        title="Your banks stay where they are."
         lede="Pixely is designed to sit above the banking relationships a
-          group already has rather than replace them — one place to see and
-          govern accounts that stay exactly where they are."
+          group already has, and does not replace them. It gives one place
+          to see and govern accounts that stay where they are."
         ground="bone"
       >
         <FeatureGrid
           items={[
             {
-              label: "Your banks, connected",
+              label: "Connected to your banks",
               body: "Accounts at the banks you already work with report into the one ledger. Nothing has to move for the group to see it whole.",
             },
             {
               label: "Algeria's own rails",
-              body: "Built around the rails the country actually clears on — ARTS for real-time gross settlement, ATCI for interbank clearing and SWIFT for cross-border.",
+              body: "Built around the rails the country clears on: ARTS for real-time gross settlement, ATCI for interbank clearing and SWIFT for cross-border.",
             },
             {
               label: "Signed, scoped, recorded",
@@ -126,8 +123,8 @@ export default function EnterprisesPage() {
       <SolutionCTA
         index="04 — Get started"
         titleLines={["See the group", "whole"]}
-        lede="Tell us how your group is structured — its entities, its banks
-          and who approves what — and we will walk you through how the
+        lede="Tell us how your group is structured: its entities, its banks
+          and who approves what. We will walk you through how the
           platform is built to model it."
         primary={{ label: "Talk to us", href: `/${topicHref("platform")}` }}
       />

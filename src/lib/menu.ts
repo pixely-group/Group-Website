@@ -37,13 +37,14 @@ export const MENU: MenuColumn[] = [
     href: "#product",
     note: "The six services the platform is built from.",
     links: [
-      { label: "Payments", href: "/platform/payments" },
-      { label: "eWallets", href: "/platform/ewallets" },
-      /* The first service with a page of its own — the template the other
-         five will follow. */
+      /* Identity and fraud lead: they are what the site opens with.
+         Identity was also the first service with a page of its own — the
+         template the other five follow. */
       { label: "Identity", href: "/platform/identity" },
       { label: "AI services", href: "/platform/ai" },
       { label: "Compliance", href: "/platform/compliance" },
+      { label: "Payments", href: "/platform/payments" },
+      { label: "eWallets", href: "/platform/ewallets" },
       { label: "APIs and SDKs", href: "/platform/apis" },
     ],
   },

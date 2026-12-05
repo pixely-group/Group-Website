@@ -13,7 +13,7 @@ import HairlineFigure from "@/components/ui/HairlineFigure";
 export const metadata: Metadata = {
   title: "Pixely — Compliance",
   description:
-    "Regulatory compliance, risk management and audit-ready reporting built into the platform — anti-money-laundering checks, risk scoring and an audit trail inside every transaction.",
+    "Regulatory compliance, risk management and audit-ready reporting built into the platform: anti-money-laundering checks, risk scoring and an audit trail inside every transaction.",
 };
 
 /**
@@ -34,16 +34,15 @@ export default function CompliancePage() {
         title="Audit-ready,"
         serif="by construction"
         lede="Regulatory compliance, risk management and audit-ready
-          reporting, built into the platform rather than assembled afterwards
-          — so every new service inherits them instead of re-implementing
-          them."
+          reporting are built into the platform, so every new service
+          inherits them."
         figure={<HairlineFigure file="compliance.js" name="vault" />}
         topic="platform"
       />
 
       <ServiceBand
         index="01 — Inside the transaction"
-        title="Checked as it happens, not reconciled after."
+        title="Each transaction is checked as it happens."
         lede="Anti-money-laundering checks, risk scoring and the audit trail
           run inside each transaction. By the time a payment settles, the
           evidence that it was allowed to is already on the record."
@@ -55,7 +54,7 @@ export default function CompliancePage() {
             items={[
               {
                 label: "Customer due diligence",
-                body: "Every holder is proved before an account exists — people by document, chip and face, businesses by registry and beneficial owners.",
+                body: "Every holder is proved before an account exists: people by document, chip and face, businesses by registry and beneficial owners.",
               },
               {
                 label: "Screening",
@@ -63,11 +62,11 @@ export default function CompliancePage() {
               },
               {
                 label: "Transaction monitoring",
-                body: "Patterns that suggest laundering or the financing of terrorism are watched for across accounts and over time, not one payment at a time.",
+                body: "Patterns that suggest laundering or the financing of terrorism are watched for across accounts and over time.",
               },
               {
                 label: "Case management",
-                body: "An alert becomes a case with its evidence attached — the accounts, the movements, the signals — and a decision someone signs.",
+                body: "An alert becomes a case with its evidence attached (the accounts, the movements, the signals) and a decision someone signs.",
               },
               {
                 label: "Reporting",
@@ -102,10 +101,10 @@ export default function CompliancePage() {
 
       <ServiceBand
         index="02 — Risk management"
-        title="Risk, managed while it is still risk."
-        lede="A risk found at month-end is a loss. The platform is built to
-          see it at the account, the payment and the portfolio as each one
-          changes."
+        title="Risk is managed as it changes."
+        lede="The platform is built to see risk at the account, the payment
+          and the portfolio as each one changes, without waiting for
+          month-end."
         ground="bone"
       >
         <FeatureGrid
@@ -116,7 +115,7 @@ export default function CompliancePage() {
             },
             {
               label: "Limits and controls",
-              body: "Per-payment, per-period and per-counterparty limits, enforced before anything moves rather than discovered after.",
+              body: "Per-payment, per-period and per-counterparty limits, enforced before anything moves.",
             },
             {
               label: "Dual control",
@@ -132,7 +131,7 @@ export default function CompliancePage() {
             },
             {
               label: "Every change recorded",
-              body: "Who changed a rule, a limit or a role, when, and with whose approval — governance on the same record as the money.",
+              body: "Who changed a rule, a limit or a role, when, and with whose approval, kept on the same record as the money.",
             },
           ]}
         />
@@ -140,9 +139,9 @@ export default function CompliancePage() {
 
       <ServiceBand
         index="03 — How the record is kept"
-        title="An answer for every question an auditor asks."
-        lede="Four movements, and each leaves something behind: the evidence
-          is produced by the work itself, not collected afterwards."
+        title="The evidence is recorded as the work is done."
+        lede="Four steps. Each one adds to the record, so the evidence does
+          not have to be collected afterwards."
         ground="ink"
       >
         <FlowSteps
@@ -157,11 +156,11 @@ export default function CompliancePage() {
             },
             {
               title: "Record",
-              body: "Every decision written to an append-only, hash-linked ledger under dual control — a record nobody can edit.",
+              body: "Every decision written to an append-only, hash-linked ledger under dual control, a record nobody can edit.",
             },
             {
               title: "Report",
-              body: "Reports, exports and read-only auditor access drawn from that record, so the evidence is the history itself.",
+              body: "Reports, exports and read-only auditor access are drawn from that same record.",
             },
           ]}
         />
@@ -169,7 +168,7 @@ export default function CompliancePage() {
 
       <ServiceBand
         index="04 — Built around"
-        title="The texts it answers to."
+        title="The laws it works within."
         lede="Regulatory-ready means built for a specific body of law. These
           are the texts the compliance service is designed to work within."
         ground="bone"
@@ -178,7 +177,7 @@ export default function CompliancePage() {
           laws={[
             {
               law: LAWS["05-01"],
-              bears: "The prevention of money laundering and terrorist financing — the duties to know the customer, watch the transactions and report what is suspicious.",
+              bears: "The prevention of money laundering and terrorist financing: the duties to know the customer, watch the transactions and report what is suspicious.",
             },
             {
               law: LAWS["18-07"],

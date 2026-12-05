@@ -14,7 +14,7 @@ import HairlineFigure from "@/components/ui/HairlineFigure";
 export const metadata: Metadata = {
   title: "Pixely — Payments",
   description:
-    "Real-time payments, transfers and merchant collections for Algeria — routed across ARTS, ATCI and SWIFT and settled as they happen, not overnight.",
+    "Real-time payments, transfers and merchant collections for Algeria, routed across ARTS, ATCI and SWIFT and settled as they happen.",
 };
 
 /**
@@ -33,23 +33,21 @@ export default function PaymentsPage() {
     <ServiceShell>
       <ProductHero
         eyebrow="Platform — Payments"
-        title="Money that"
-        serif="moves now"
+        title="Real-time"
+        serif="payments"
         lede="Real-time payments, transfers and merchant collections, built
           for Algeria: person to person, business to business and merchant
-          payments settled as they happen — not gathered into a nightly batch
-          and cleared the next working day."
+          payments, settled as they happen."
         figure={<HairlineFigure file="payments.js" name="payments" />}
         topic="platform"
       />
 
       <ServiceBand
-        index="01 — Real time, not overnight"
+        index="01 — Settled in real time"
         title="Every payment, as it happens."
-        lede="A payment on Pixely is not a request that waits for the end of
-          the day. It is screened, routed and posted while the person who
-          sent it is still looking at the screen — and both sides see the
-          same state at the same moment."
+        lede="A payment on Pixely is screened, routed and posted while the
+          person who sent it is still looking at the screen, and both sides
+          see the same state at the same moment."
         ground="ink"
       >
         <div className="grid gap-12 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-16">
@@ -58,19 +56,19 @@ export default function PaymentsPage() {
             items={[
               {
                 label: "Person to person",
-                body: "Send to a contact or an account, and the money is there when the confirmation is — no waiting for the next clearing cycle.",
+                body: "Send to a contact or an account, and the money is there when the confirmation is, with no clearing cycle to wait for.",
               },
               {
                 label: "Business payments",
-                body: "Suppliers, payroll and transfers between your own entities, with the approvals your organisation already requires sitting in the path of each one.",
+                body: "Suppliers, payroll and transfers between your own entities, each one subject to the approvals your organisation already requires.",
               },
               {
                 label: "Merchant collections",
-                body: "Take payment online, in store or by request, and see each collection land on your ledger the moment it settles rather than in tomorrow's report.",
+                body: "Take payment online, in store or by request, and see each collection on your ledger the moment it settles.",
               },
               {
                 label: "Payouts",
-                body: "Pay many people at once — sellers, staff, refunds — by file or by API, every line tracked to its own outcome.",
+                body: "Pay many people at once (sellers, staff, refunds) by file or by API, with every line tracked to its own outcome.",
               },
               {
                 label: "One confirmation",
@@ -78,7 +76,7 @@ export default function PaymentsPage() {
               },
               {
                 label: "Reconciled as it lands",
-                body: "Every movement arrives categorised and matched to what it pays for, so reconciliation is a property of the ledger rather than a monthly event.",
+                body: "Every movement arrives categorised and matched to what it pays for, so the ledger is reconciled as each payment lands.",
               },
             ]}
           />
@@ -106,11 +104,11 @@ export default function PaymentsPage() {
 
       <ServiceBand
         index="02 — The rails underneath"
-        title="Four ways out, one platform."
+        title="Four routes on one platform."
         lede="Algeria's money moves on national rails, and the platform is
-          built on them rather than around them. Each payment is routed to
-          the rail that fits it — and whichever it takes, it lands on the
-          same ledger, in the same record."
+          built on them. Each payment is routed to the rail that fits it.
+          Whichever it takes, it lands on the same ledger, in the same
+          record."
         ground="bone"
       >
         <RailBoard />
@@ -119,15 +117,15 @@ export default function PaymentsPage() {
       <ServiceBand
         index="03 — How it runs"
         title="From a tap to settled."
-        lede="Four movements, and none of them waits for the night: the
-          checks run in the path of the payment, not after it."
+        lede="Four steps, with the checks run before the payment moves.
+          None of them waits for an overnight batch."
         ground="ink"
       >
         <FlowSteps
           steps={[
             {
               title: "Initiate",
-              body: "From an app, a checkout or an API call — the payer proved once by the platform's identity layer, not asked again.",
+              body: "From an app, a checkout or an API call. The payer is proved once by the identity layer and not asked again.",
             },
             {
               title: "Screen",
@@ -135,7 +133,7 @@ export default function PaymentsPage() {
             },
             {
               title: "Route",
-              body: "The platform chooses the rail — book transfer, ARTS, ATCI or SWIFT — from where the money is going and what it is for.",
+              body: "The platform chooses the rail (book transfer, ARTS, ATCI or SWIFT) from where the money is going and what it is for.",
             },
             {
               title: "Settle",
@@ -148,9 +146,8 @@ export default function PaymentsPage() {
       <ServiceBand
         index="04 — Built around"
         title="The texts it answers to."
-        lede="A payment platform in Algeria is built for a body of law, not
-          around it. These are the texts the payments service is designed to
-          work within."
+        lede="These are the Algerian texts the payments service is designed
+          to work within."
         ground="bone"
       >
         <LawList
@@ -161,7 +158,7 @@ export default function PaymentsPage() {
             },
             {
               law: LAWS["25-02"],
-              bears: "The Banque d'Algérie's rules for payment service providers — how they are authorised, and how they must operate.",
+              bears: "The Banque d'Algérie's rules for payment service providers: how they are authorised, and how they must operate.",
             },
             {
               law: LAWS["18-05"],

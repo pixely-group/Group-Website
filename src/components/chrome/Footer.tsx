@@ -107,8 +107,8 @@ export default function Footer() {
           <div>
             <Wordmark />
             <p className="mt-5 max-w-xs text-[0.9rem] leading-relaxed text-(--muted)">
-              Payments, digital identity and AI in one platform, built for
-              Algeria.
+              AI identity verification and fraud prevention, with payments,
+              in one platform built for Algeria.
             </p>
           </div>
 
@@ -246,7 +246,7 @@ export default function Footer() {
         </div>
 
         <p className="type-label mt-8 text-(--faint)">
-          © {new Date().getFullYear()} Pixely — AI-powered fintech platform
+          © {new Date().getFullYear()} {OFFICES[0].entity}, {OFFICES[0].city}
         </p>
       </div>
     </footer>

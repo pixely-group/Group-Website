@@ -13,12 +13,12 @@ const [algiers] = OFFICES;
  * it has launched, because nothing has.
  */
 export const SHORT =
-  "Pixely is building payments, digital identity and AI into one platform for Algeria, and connecting it outward.";
+  "Pixely is building AI identity verification and fraud prevention, with payments, into one platform for Algeria, and connecting it outward.";
 
 export const FULL =
-  `${SHORT} The platform is designed to bring together real-time payments, transfers and merchant collections; ` +
-  "digital wallets for individuals, businesses and institutions; identity verification, eKYC and KYB; " +
-  "AI-assisted fraud detection and decisioning; and regulatory compliance with audit-ready reporting — " +
+  `${SHORT} The platform is designed to bring together identity verification, eKYC and KYB; ` +
+  "AI-assisted fraud detection and decisioning; regulatory compliance with audit-ready reporting; " +
+  "real-time payments, transfers and merchant collections; and digital wallets for individuals, businesses and institutions, " +
   `with APIs and SDKs for others to build on. The company behind it is ${algiers.entity}, ` +
   `in ${algiers.city}, where the platform is built.`;
 

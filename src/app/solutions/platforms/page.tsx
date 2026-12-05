@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 
 import SolutionCTA from "@/components/solutions/SolutionCTA";
 import SolutionHero from "@/components/solutions/SolutionHero";
-import { PlatformsGlyph } from "@/components/solutions/SolutionGlyphs";
 import { LAWS, LawList, Markers } from "@/components/solutions/parts";
 import {
   FeatureGrid,
@@ -33,15 +32,14 @@ export default function PlatformsPage() {
         lede="Collect, split and pay out programmatically. Funds are split,
           held and disbursed by rule, with obligations tracked for each
           seller and every payout on a record you can audit."
-        glyph={<PlatformsGlyph />}
         talk={{ label: "Partner with us", href: `/${topicHref("partnerships")}` }}
       />
 
       <ServiceBand
         index="01 — What it is built to do"
-        title="Money in, divided by rule."
+        title="Payments divided by rule."
         lede="A platform takes one payment and owes it to several people.
-          The platform is built so that division is written once, in code,
+          Pixely is built so that the division is written once, in code,
           and carried out the same way every time."
         ground="bone"
       >
@@ -55,7 +53,7 @@ export default function PlatformsPage() {
             {
               value: "By rule",
               label: "Splits and payouts in code",
-              body: "Commission, fees and shares written as rules, not worked out in a spreadsheet at the end of the week.",
+              body: "Commission, fees and shares are written as rules and applied to each collection.",
             },
             {
               value: "Traceable",
@@ -70,14 +68,14 @@ export default function PlatformsPage() {
         index="02 — How the money moves"
         title="From one payment to many payouts."
         lede="Four movements between a buyer paying and every seller being
-          paid — each one a rule you set, not a task someone runs."
+          paid. Each one is a rule you set."
         ground="ink"
       >
         <FlowSteps
           steps={[
             {
               title: "Split rules",
-              body: "Write the split once — commission, fees, the seller's share — and every collection is divided by it as it lands.",
+              body: "Write the split once (commission, fees, the seller's share) and every collection is divided by it as it lands.",
             },
             {
               title: "Holds",
@@ -89,7 +87,7 @@ export default function PlatformsPage() {
             },
             {
               title: "Seller ledgers",
-              body: "What every seller is owed, holding and paid, kept as it happens and visible to them as well as to you.",
+              body: "What each seller is owed, has on hold and has been paid, kept current and visible to them and to you.",
             },
           ]}
         />
@@ -98,20 +96,19 @@ export default function PlatformsPage() {
       <ServiceBand
         index="03 — Around it"
         title="Built for the marketplace."
-        lede="Splitting money is the middle of it. Around the split, the
-          platform carries the sellers you onboard and the collections that
-          fund them."
+        lede="The split is only part of it. The platform also verifies the
+          sellers you onboard and takes the collections that fund them."
         ground="bone"
       >
         <FeatureGrid
           items={[
             {
-              label: "Sellers, verified",
+              label: "Seller verification",
               body: "Registry records, beneficial owners and signatories for every business you onboard, through the same identity checks as the rest of the platform.",
             },
             {
               label: "Merchant collections",
-              body: "Payments from buyers built to settle as they happen rather than in a nightly batch, so the split has money to work with straight away.",
+              body: "Payments from buyers, built to settle as they happen, so the split has money to work with straight away.",
             },
             {
               label: "Wallets for sellers",
@@ -127,8 +124,8 @@ export default function PlatformsPage() {
       <SolutionCTA
         index="04 — Get started"
         titleLines={["Split your", "first payment"]}
-        lede="Tell us about your marketplace or platform — who pays, who is
-          paid and on what terms — and we will talk through how its rules
+        lede="Tell us about your marketplace or platform: who pays, who is
+          paid and on what terms. We will talk through how its rules
           would be written."
         primary={{ label: "Partner with us", href: `/${topicHref("partnerships")}` }}
       />

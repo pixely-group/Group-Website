@@ -13,7 +13,7 @@ const DIMENSIONS = [
     id: "startups",
     label: "Startups",
     headline: "Launch a financial product on one integration.",
-    body: "Accounts, payments, identity checks and fraud screening behind a single API, so a team builds its product rather than a stack of providers.",
+    body: "Accounts, payments, identity checks and fraud screening behind a single API, so a small team can spend its time on the product.",
     stats: [
       ["One API", "Payments, wallets, identity and AI"],
       ["Sandbox", "Simulated rails to build against"],
@@ -28,7 +28,7 @@ const DIMENSIONS = [
     body: "Entities, currencies and rails brought into a single ledger with role-based control, while the banks you already work with stay connected underneath.",
     stats: [
       ["One ledger", "Across entities and currencies"],
-      ["Real time", "Cash visibility, not end of day"],
+      ["Real time", "Cash visibility as it happens"],
       ["Roles", "Approvals that match your organisation"],
     ],
     rail: ["Entity graph", "Approval matrix", "ERP sync", "Audit export"],
@@ -48,10 +48,10 @@ const DIMENSIONS = [
   {
     id: "treasury",
     label: "Financial teams",
-    headline: "Close the month while the month is still running.",
-    body: "Every movement categorised, matched and exportable as it happens, so reconciliation becomes a property of the ledger rather than a monthly event.",
+    headline: "Reconcile as you go, and close the month sooner.",
+    body: "Each movement is categorised, matched and exportable as it happens, so most of the reconciliation is done before month-end.",
     stats: [
-      ["Continuous", "Reconciliation, not month-end"],
+      ["Continuous", "Reconciliation as you go"],
       ["Matched", "As transactions settle"],
       ["Immutable", "An evidence trail for auditors"],
     ],
@@ -148,7 +148,7 @@ export default function UseCases() {
           07 — Who it is for
         </p>
         <h2 className="type-headline text-big max-w-[16ch] text-balance">
-          The same rails, seen from five directions.
+          One platform for five kinds of customer.
         </h2>
 
         <div

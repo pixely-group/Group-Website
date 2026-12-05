@@ -15,7 +15,7 @@ import {
 export const metadata: Metadata = {
   title: "Pixely — Press",
   description:
-    "Press and media: a description of Pixely you can quote, the two companies behind it and their registration details, the wordmark, and the media contact.",
+    "Press and media: a description of Pixely you can quote, the company behind it and its registration details, the wordmark, and the media contact.",
 };
 
 /**
@@ -32,10 +32,10 @@ export default function PressPage() {
       <CompanyHero
         eyebrow="Company — Press"
         title="For the"
-        serif="record"
+        serif="press"
         lede="For journalists and editors: a description of Pixely you can
-          quote as it stands, the two companies behind it, the wordmark, and
-          the address that answers media enquiries."
+          quote as it stands, the company behind it, the wordmark, and
+          the address for media enquiries."
         actions={[
           { label: "Media enquiry", href: "/#contact-press" },
           { label: "About Pixely", href: "/about", variant: "outline" },
@@ -68,8 +68,8 @@ export default function PressPage() {
         index="03 — The name and the mark"
         title="Pixely, with a full stop."
         lede="The wordmark is the name in capitals, closed by the brand's full
-          stop — a square on the baseline. For the mark in a format you can
-          print, write to the press desk."
+          stop, a square on the baseline. For the mark in a format you can
+          print, write to us."
         ground="bone"
       >
         <BrandMark />
@@ -78,15 +78,15 @@ export default function PressPage() {
             items={[
               {
                 label: "The name",
-                body: "In running text the company is Pixely — one word, a capital P, no full stop. The capitals and the square belong to the wordmark.",
+                body: "In running text the company is Pixely: one word, a capital P, no full stop. The capitals and the square belong to the wordmark.",
               },
               {
                 label: "The full stop",
-                body: "The square is the mark's own punctuation, set in Signal — the brand's one accent. It closes the name the way a full stop closes a sentence.",
+                body: "The square is the mark's own punctuation, set in Signal, the brand's one accent. It closes the name the way a full stop closes a sentence.",
               },
               {
                 label: "The short form",
-                body: "P and the square — the same mark contracted, as the navigation bar gathers it when the page scrolls. The letters between fold away; the full stop stays.",
+                body: "P and the square: the same mark contracted, as the navigation bar shows it when the page scrolls. The letters between fold away and the full stop stays.",
               },
             ]}
           />
@@ -97,7 +97,7 @@ export default function PressPage() {
         index="04 — Media enquiries"
         titleLines={["Talk", "to us"]}
         lede="For interviews, briefings and anything this page does not answer,
-          write to contact@pixely.uk or use the contact form — it opens on
+          write to contact@pixely.uk or use the contact form, which opens on
           Press."
         actions={[
           { label: "Media enquiry", href: "/#contact-press" },

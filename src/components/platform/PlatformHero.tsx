@@ -52,7 +52,8 @@ export default function PlatformHero({
   title: string;
   serif: string;
   lede: React.ReactNode;
-  glyph: React.ReactNode;
+  /** The page's figure. Left out, the hero is set in type alone. */
+  glyph?: React.ReactNode;
   primary: Action;
   secondary?: Action;
 }) {
@@ -87,8 +88,14 @@ export default function PlatformHero({
           </span>
         </h1>
 
-        <div className="mt-12 grid items-center gap-12 lg:mt-16 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
-          <div>
+        <div
+          className={
+            glyph
+              ? "mt-12 grid items-center gap-12 lg:mt-16 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]"
+              : "mt-12 grid gap-10 border-t border-(--line) pt-9 md:grid-cols-[minmax(0,1fr)_auto] md:items-end lg:mt-16"
+          }
+        >
+          <div className={glyph ? undefined : "contents"}>
             <p
               data-fade
               className="max-w-[46ch] text-[1.02rem] leading-relaxed text-(--muted)"
@@ -97,7 +104,9 @@ export default function PlatformHero({
             </p>
             <div
               data-fade
-              className="mt-9 flex w-fit flex-col items-stretch gap-3 sm:w-auto sm:flex-row sm:flex-wrap sm:items-center"
+              className={`flex w-fit flex-col items-stretch gap-3 sm:w-auto sm:flex-row sm:flex-wrap sm:items-center ${
+                glyph ? "mt-9" : ""
+              }`}
             >
               <MagneticButton href={primary.href} size="md">
                 {primary.label}
@@ -109,9 +118,11 @@ export default function PlatformHero({
               )}
             </div>
           </div>
-          <div data-fade className="relative lg:-mr-[5%]">
-            {glyph}
-          </div>
+          {glyph && (
+            <div data-fade className="relative lg:-mr-[5%]">
+              {glyph}
+            </div>
+          )}
         </div>
 
         <div data-fade className="mt-16 flex items-center gap-3">

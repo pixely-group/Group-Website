@@ -568,6 +568,12 @@ export default function AuthDialog({
           })}
         </div>
 
+        {/* The connectors are shown only where they are configured: a button
+            that does nothing when pressed is worse than no button. Until the
+            answer is in, and wherever neither is set up, the form stands
+            alone under the tabs. */}
+        {live?.google || live?.apple ? (
+        <>
         <div className="mt-7 flex flex-col gap-3">
           {/* A configured connector is a real navigation — the whole page
               goes to the provider and comes back signed in. An unconfigured
@@ -580,6 +586,7 @@ export default function AuthDialog({
               notice that used to explain sat in the div that was asked off
               the panel, and both connectors are configured everywhere this
               runs. */}
+          {live.google && (
           <Provider
             label={signingUp ? "Register with Google" : "Continue with Google"}
             onPress={() =>
@@ -591,6 +598,8 @@ export default function AuthDialog({
           >
             <GoogleMark />
           </Provider>
+          )}
+          {live.apple && (
           <Provider
             label={signingUp ? "Register with Apple" : "Continue with Apple"}
             onPress={() =>
@@ -602,6 +611,7 @@ export default function AuthDialog({
           >
             <AppleMark />
           </Provider>
+          )}
         </div>
 
         {/* A rule with the word set into it, rather than a word floating
@@ -611,6 +621,10 @@ export default function AuthDialog({
           <span className="type-label text-(--faint)">or</span>
           <span className="h-px flex-1 bg-(--line)" />
         </div>
+        </>
+        ) : (
+          <div aria-hidden className="mt-7" />
+        )}
 
         <form
           id="auth-panel-form"

@@ -14,7 +14,7 @@ import HairlineFigure from "@/components/ui/HairlineFigure";
 export const metadata: Metadata = {
   title: "Pixely — Developer access",
   description:
-    "Build on the Pixely platform: APIs, SDKs, a sandbox and an event stream, being built now and open by request — what developers will get, and how to ask.",
+    "Build on the Pixely platform: APIs, SDKs, a sandbox and an event stream, being built now and open by request. What developers will get, and how to ask.",
 };
 
 /**
@@ -30,7 +30,7 @@ export default function DevelopersPage() {
         eyebrow="Platform — Developer access"
         title="Build on"
         serif="Pixely"
-        lede="Developer-first APIs and SDKs for payments, wallets, identity,
+        lede="APIs and SDKs for payments, wallets, identity,
           intelligence and compliance, on one platform. They are being built
           now; the sandbox and the reference open by request."
         glyph={
@@ -44,9 +44,9 @@ export default function DevelopersPage() {
 
       <ServiceBand
         index="01 — What you will get"
-        title="Everything the platform does, by call."
+        title="Everything the platform does, as an API."
         lede="The same platform the services run on, exposed to your own
-          code — so what you build inherits the identity, the ledger and the
+          code, so what you build inherits the identity, the ledger and the
           controls underneath."
         ground="bone"
       >
@@ -54,7 +54,7 @@ export default function DevelopersPage() {
           items={[
             {
               label: "A REST API",
-              body: "Payments, wallets, identity, decisioning and reporting behind one consistent API — one shape of request and one shape of error across every service.",
+              body: "Payments, wallets, identity, decisioning and reporting behind one consistent API, with the same request and error format across every service.",
             },
             {
               label: "SDKs and capture kits",
@@ -66,11 +66,11 @@ export default function DevelopersPage() {
             },
             {
               label: "Events and webhooks",
-              body: "Every posting, approval and settlement as an event, delivered to your endpoint — so your systems hear what happened rather than polling for it.",
+              body: "Every posting, approval and settlement is an event delivered to your endpoint, so your systems do not have to poll.",
             },
             {
               label: "Scoped keys",
-              body: "Keys scoped to what they are for, mutual TLS and replay windows: the application layer of the platform's security, in your hands.",
+              body: "Keys scoped to what they are for, mutual TLS and replay windows: the application layer of the platform's security.",
             },
             {
               label: "The reference",
@@ -90,9 +90,9 @@ export default function DevelopersPage() {
       <ServiceBand
         index="02 — The shape of a call"
         title="Say what should happen."
-        lede="A request names the outcome; the platform is designed to handle
-          the rest — the rail, the approvals, the record — and to tell you
-          about each step as an event."
+        lede="A request names the outcome. The platform is designed to handle
+          the rail, the approvals and the record, and to tell you about
+          each step as an event."
         ground="ink"
       >
         <div className="grid gap-12 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-16">
@@ -107,7 +107,7 @@ export default function DevelopersPage() {
               items={[
                 {
                   label: "Idempotent",
-                  body: "Every write carries a key, so a retried request is recognised rather than repeated. A payment is sent once.",
+                  body: "Every write carries a key, so a retried request is recognised and the payment is sent only once.",
                 },
                 {
                   label: "Rail-agnostic",
@@ -115,7 +115,7 @@ export default function DevelopersPage() {
                 },
                 {
                   label: "Policy-aware",
-                  body: "Approvals are part of the call's life. A request above your threshold waits, and says so.",
+                  body: "Approvals are part of the call's lifecycle. A request above your threshold waits, and says so.",
                 },
                 {
                   label: "Evented",
@@ -138,7 +138,7 @@ export default function DevelopersPage() {
           steps={[
             {
               title: "Ask",
-              body: "Tell us what you are building through the developer access form — the product, the services it needs and the timeline.",
+              body: "Tell us what you are building through the developer access form: the product, the services it needs and the timeline.",
             },
             {
               title: "Talk",

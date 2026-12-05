@@ -17,33 +17,33 @@ import { gsap } from "@/lib/gsap";
 const SERVICES = [
   {
     index: 1,
-    figure: { file: "payments.js", name: "payments" },
-    label: "Payments",
-    note: "Real-time payments, transfers and merchant collections.",
-  },
-  {
-    index: 2,
-    figure: { file: "ewallets.js", name: "wallet" },
-    label: "eWallets",
-    note: "Secure digital wallets for individuals, businesses and institutions.",
-  },
-  {
-    index: 3,
     figure: { file: "identity.js", name: "tablet" },
     label: "Identity",
     note: "Digital identity verification, eKYC and KYB, and authentication built for trust.",
   },
   {
-    index: 4,
+    index: 2,
     figure: { file: "ai.js", name: "chat" },
     label: "AI services",
     note: "Fraud detection, intelligent automation and AI-assisted decisioning.",
   },
   {
-    index: 5,
+    index: 3,
     figure: { file: "compliance.js", name: "vault" },
     label: "Compliance",
     note: "Regulatory compliance, risk management and audit-ready reporting.",
+  },
+  {
+    index: 4,
+    figure: { file: "payments.js", name: "payments" },
+    label: "Payments",
+    note: "Real-time payments, transfers and merchant collections.",
+  },
+  {
+    index: 5,
+    figure: { file: "ewallets.js", name: "wallet" },
+    label: "eWallets",
+    note: "Secure digital wallets for individuals, businesses and institutions.",
   },
   {
     index: 6,

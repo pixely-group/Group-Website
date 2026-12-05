@@ -74,16 +74,16 @@ type Tx = {
   initials: string;
 };
 
-/* The people and states from the original design, on the transactions a bank
+/* The states from the original design, with Algerian names, on the transactions a bank
    actually shows: a card tap, a transfer out, one still clearing, one that
    did not go through. */
 const TRANSACTIONS: Tx[] = [
   { name: "Contactless", detail: "Alger, DZ", state: "Sent", amount: "350,00", credit: false, time: "09:41", initials: "AL" },
-  { name: "Marcus Lee", detail: "Transfer", state: "Sent", amount: "3 200,00", credit: false, time: "07:30", initials: "ML" },
-  { name: "Evelyn Harper", detail: "Incoming", state: "Pending", amount: "1 500,00", credit: true, time: "19:12", initials: "EH" },
-  { name: "Liam Patel", detail: "Transfer", state: "Received", amount: "4 000,00", credit: true, time: "20:05", initials: "LP" },
-  { name: "Sophia Chen", detail: "Card payment", state: "Failed", amount: "500,00", credit: false, time: "19:45", initials: "SC" },
-  { name: "Acme Corp", detail: "Invoice 8841", state: "Received", amount: "24 000,00", credit: true, time: "Yesterday", initials: "AC" },
+  { name: "Karim Benali", detail: "Transfer", state: "Sent", amount: "3 200,00", credit: false, time: "07:30", initials: "KB" },
+  { name: "Nadia Haddad", detail: "Incoming", state: "Pending", amount: "1 500,00", credit: true, time: "19:12", initials: "NH" },
+  { name: "Yacine Mansouri", detail: "Transfer", state: "Received", amount: "4 000,00", credit: true, time: "20:05", initials: "YM" },
+  { name: "Pharmacie El Biar", detail: "Card payment", state: "Failed", amount: "500,00", credit: false, time: "19:45", initials: "PE" },
+  { name: "Sétif Emballage", detail: "Invoice 8841", state: "Received", amount: "24 000,00", credit: true, time: "Yesterday", initials: "SE" },
   { name: "Aurès Energie", detail: "Direct debit", state: "Sent", amount: "890,00", credit: false, time: "Yesterday", initials: "AE" },
   { name: "Payroll", detail: "84 people", state: "Sent", amount: "128 400,00", credit: false, time: "Mon", initials: "PR" },
 ];
@@ -413,9 +413,9 @@ function SendScreen({ onBack, c }: { onBack: () => void; c: C }) {
       <p style={{ fontSize: 15, fontWeight: 600, color: c.MUTED }}>To</p>
       <div className="mt-[10px] flex items-center gap-[13px] pb-[16px]" style={{ borderBottom: `1px solid ${c.SEP}` }}>
         <span className="flex size-[42px] items-center justify-center rounded-full"
-              style={{ background: c.CHIP, color: c.FG, fontSize: 14, fontWeight: 700 }}>EH</span>
+              style={{ background: c.CHIP, color: c.FG, fontSize: 14, fontWeight: 700 }}>NH</span>
         <span>
-          <span className="block" style={{ fontSize: 16, fontWeight: 600, color: c.FG }}>Evelyn Harper</span>
+          <span className="block" style={{ fontSize: 16, fontWeight: 600, color: c.FG }}>Nadia Haddad</span>
           <span className="block" style={{ fontSize: 13, color: c.MUTED }}>IBAN ···· 4417</span>
         </span>
       </div>

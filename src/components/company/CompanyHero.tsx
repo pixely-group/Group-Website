@@ -32,7 +32,8 @@ export default function CompanyHero({
   serif: string;
   lede: React.ReactNode;
   actions: HeroAction[];
-  aside: React.ReactNode;
+  /** The page's figure. Left out, the hero is set in type alone. */
+  aside?: React.ReactNode;
   /** The display size. A long serif answer needs About's narrower clamp. */
   titleClassName?: string;
 }) {
@@ -67,8 +68,14 @@ export default function CompanyHero({
           </span>
         </h1>
 
-        <div className="mt-12 grid items-end gap-14 lg:mt-16 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-20">
-          <div>
+        <div
+          className={
+            aside
+              ? "mt-12 grid items-end gap-14 lg:mt-16 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-20"
+              : "mt-12 grid gap-10 border-t border-(--line) pt-9 md:grid-cols-[minmax(0,1fr)_auto] md:items-end lg:mt-16"
+          }
+        >
+          <div className={aside ? undefined : "contents"}>
             <p
               data-fade
               className="max-w-[46ch] text-[1.02rem] leading-relaxed text-(--muted)"
@@ -77,7 +84,9 @@ export default function CompanyHero({
             </p>
             <div
               data-fade
-              className="mt-9 flex w-fit flex-col items-stretch gap-3 sm:w-auto sm:flex-row sm:flex-wrap sm:items-center"
+              className={`flex w-fit flex-col items-stretch gap-3 sm:w-auto sm:flex-row sm:flex-wrap sm:items-center ${
+                aside ? "mt-9" : ""
+              }`}
             >
               {actions.map((action) => (
                 <MagneticButton
@@ -91,9 +100,11 @@ export default function CompanyHero({
               ))}
             </div>
           </div>
-          <div data-fade className="relative">
-            {aside}
-          </div>
+          {aside && (
+            <div data-fade className="relative">
+              {aside}
+            </div>
+          )}
         </div>
 
         <div data-fade className="mt-16 flex items-center gap-3">

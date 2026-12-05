@@ -27,7 +27,7 @@ const SAMPLES: Sample[] = [
     id: "accounts",
     label: "Accounts",
     title: "Open an account",
-    body: "Dinar accounts for a person or a business, opened against a holder who has already been proved — the ledger behind every other call.",
+    body: "Dinar accounts for a person or a business, opened for a holder already proved. They are the ledger behind every other call.",
     code: `POST /accounts
 {
   "holder": "hld_…",
@@ -46,7 +46,7 @@ const SAMPLES: Sample[] = [
     id: "payments",
     label: "Payments",
     title: "Move money",
-    body: "One call for any destination. The platform chooses the rail — a book transfer, ARTS, ATCI or SWIFT — and the same request can be retried safely.",
+    body: "One call for any destination. The platform chooses the rail (a book transfer, ARTS, ATCI or SWIFT) and the same request can be retried safely.",
     code: `POST /payments
 Idempotency-Key: 7c1e…
 {
@@ -66,7 +66,7 @@ Idempotency-Key: 7c1e…
     id: "identity",
     label: "Identity",
     title: "Prove a person",
-    body: "Ask for the checks your policy needs and get back a verdict and an attestation — the record every later product asks instead of the person.",
+    body: "Ask for the checks your policy needs and get back a verdict and an attestation, which later products read without asking the person again.",
     code: `POST /verifications
 {
   "subject": "usr_…",
@@ -83,7 +83,7 @@ Idempotency-Key: 7c1e…
   {
     id: "webhooks",
     label: "Webhooks",
-    title: "Hear it happen",
+    title: "Receive events",
     body: "Every state change arrives as a signed event at an address you choose, so your system learns a payment settled when it settles.",
     code: `POST https://your-app.example/hooks
 Pixely-Signature: t=…, v1=…
@@ -249,9 +249,8 @@ export default function ApiConsole() {
           </code>
         </pre>
         <p className="type-label mt-5 border-t border-(--line) pt-4 text-[0.625rem] leading-relaxed text-(--faint)">
-          The shape of the thing, not its reference. Paths and fields are
-          sketched to show what each resource does; the API reference comes
-          with sandbox access.
+          These are sketches, not the API reference. Paths and fields show
+          what each resource does; the reference comes with sandbox access.
         </p>
       </div>
     </div>

@@ -16,13 +16,13 @@ const RAILS = [
   {
     name: "ARTS",
     kind: "Real-time gross settlement",
-    body: "Large-value payments between banks, settled one at a time and in real time rather than netted at the end of the day.",
+    body: "Large-value payments between banks, settled one at a time and in real time, with no end-of-day netting.",
     dur: 3.2,
   },
   {
     name: "ATCI",
     kind: "Interbank clearing",
-    body: "The everyday payments that pass between Algerian banks — transfers, collections and card payments — cleared on the national system.",
+    body: "The everyday payments that pass between Algerian banks (transfers, collections and card payments), cleared on the national system.",
     dur: 3.8,
   },
   {

@@ -53,9 +53,10 @@ export default function AboutHero() {
               data-fade
               className="max-w-[46ch] text-[1.02rem] leading-relaxed text-(--muted)"
             >
-              Pixely builds payments, digital identity and AI into one
-              platform for Algeria, and connects it outward. The company
-              that carries the name is {algiers.entity}, in {algiers.city}.
+              Pixely builds AI identity verification and fraud prevention,
+              with payments, into one platform for Algeria, and connects it
+              outward. The company
+              behind it is {algiers.entity}, in {algiers.city}.
             </p>
             <div
               data-fade

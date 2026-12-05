@@ -1,36 +1,46 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Pixely website
 
-## Getting Started
+The public website of SARL PIXELY, served at [www.pixely.uk](https://www.pixely.uk/).
 
-First, run the development server:
+Pixely is an Algerian company building a platform for identity verification and fraud
+prevention, with compliance, payments, e-wallets and developer APIs alongside. This
+repository holds the marketing site only. No product code lives here.
+
+## Stack
+
+- Next.js (App Router) and React, written in TypeScript
+- Tailwind CSS for styling
+- GSAP and Lenis for scroll and motion
+- Deployed on Vercel
+
+## Running it locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The site is then at http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+builds the production version.
 
-## Learn More
+## Where things are
 
-To learn more about Next.js, take a look at the following resources:
+- `src/app` holds the routes: the home page, the platform and solutions pages, the company
+  pages and the legal documents.
+- `src/components` holds the sections and the shared interface pieces.
+- `src/lib` holds the content that several pages share: company details (`company.ts`), the
+  menu (`menu.ts`) and the laws the legal framework page cites (`laws.ts`).
+- `public/hairline` holds the line drawings used in the hero and under Core services.
+- `public/team` holds the team portraits.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Company details are written once in `src/lib/company.ts` and read everywhere else, so an
+address or a registration number only ever needs changing in one place.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Contact
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+contact@pixely.uk

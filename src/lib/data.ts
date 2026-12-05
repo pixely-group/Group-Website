@@ -113,14 +113,14 @@ export const STAGES = [
     key: "payments",
     title: "Payments",
     heading: "Real-time payments, transfers and collections.",
-    body: "Person to person, business to business, and merchant collection — cleared in real time rather than batched overnight.",
+    body: "Person to person, business to business and merchant collection, cleared in real time.",
   },
   {
     index: "02",
     key: "identity",
     title: "Identity",
-    heading: "Proved once, trusted everywhere after.",
-    body: "Digital identity verification, eKYC and KYB, and authentication built so a customer proves who they are once rather than at every counter.",
+    heading: "Verify once, reuse across services.",
+    body: "Digital identity verification, eKYC and KYB, and authentication built so a customer proves who they are once.",
   },
   {
     index: "03",
@@ -133,7 +133,7 @@ export const STAGES = [
     index: "04",
     key: "compliance",
     title: "Compliance",
-    heading: "Regulatory-ready by construction.",
-    body: "Compliance, risk management and audit-ready reporting built into the platform rather than assembled afterwards.",
+    heading: "Compliance is part of the platform.",
+    body: "Risk management and audit-ready reporting come with every service on the platform.",
   },
 ] as const;

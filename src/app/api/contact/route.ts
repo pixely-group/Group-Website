@@ -114,7 +114,7 @@ export async function POST(request: Request) {
   if (!country || country.length > 60) return fail("Please choose your country.", 400, "country");
   const subject = TOPICS.find((t) => t.id === topic);
   if (!subject) return fail("Please choose what it's about.", 400, "topic");
-  if (message.length < 20) return fail("Please tell us a little more — a sentence or two.", 400, "message");
+  if (message.length < 20) return fail("Please tell us a little more, a sentence or two.", 400, "message");
   if (message.length > 4000) return fail("Please keep it under 4,000 characters.", 400, "message");
 
   const hash = createHash("sha256").update(email).digest("hex");
