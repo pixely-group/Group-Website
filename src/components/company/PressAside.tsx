@@ -23,11 +23,9 @@ export default function PressAside() {
         For interviews, briefings and media enquiries. Or choose Press on the
         contact form.
       </p>
-      <figcaption className="type-label mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 text-(--faint)">
-        <span className="flex items-center gap-3 whitespace-nowrap">
-          <span aria-hidden className="size-[7px] bg-accent" />
-          {algiers.entity}
-        </span>
+      <figcaption className="type-label mt-7 flex items-center gap-3 whitespace-nowrap text-(--faint)">
+        <span aria-hidden className="size-[7px] bg-accent" />
+        {algiers.entity}
       </figcaption>
     </figure>
   );

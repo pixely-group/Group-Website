@@ -37,7 +37,6 @@ export const OFFICES: Office[] = [
     entity: "SARL PIXELY",
     address: ["Zone Industrielle Rouiba", "Section 7, Groupe 338", "Rouiba, Algiers", "Algeria"],
     registration: { label: "RC", value: "16/00–1054407 B25" },
-    phone: { display: "+213 (0) 5565 26391", tel: "+213556526391" },
     email: "contact@pixely.uk",
     tz: "Africa/Algiers",
   },

@@ -58,7 +58,7 @@ export default function PressPage() {
         lede="The wordmark is the name in capitals, closed by the brand's full
           stop, a square on the baseline. For the mark in a format you can
           print, write to us."
-        ground="bone"
+        ground="ink"
       >
         <BrandMark />
         <div className="mt-14">

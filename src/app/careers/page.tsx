@@ -112,7 +112,7 @@ export default function CareersPage() {
         title="How to write in."
         lede="There are no published openings at the moment, so every
           application is an open one. Four things make it easier to read."
-        ground="ink"
+        ground="bone"
       >
         <FlowSteps
           steps={[
