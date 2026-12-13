@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-import { Row } from "@/components/about/Offices";
+import { Row } from "@/components/about/Row";
 import { CORE_TEAM, TEAM, type Person } from "@/lib/company";
 
 /**

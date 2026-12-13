@@ -26,17 +26,8 @@ export default function PressAside() {
       <figcaption className="type-label mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 text-(--faint)">
         <span className="flex items-center gap-3 whitespace-nowrap">
           <span aria-hidden className="size-[7px] bg-accent" />
-          {algiers.entity} · {algiers.city}
+          {algiers.entity}
         </span>
-        {algiers.phone && (
-          <a
-            href={`tel:${algiers.phone.tel}`}
-            data-cursor="link"
-            className="whitespace-nowrap transition-colors duration-200 hover:text-accent"
-          >
-            {algiers.phone.display}
-          </a>
-        )}
       </figcaption>
     </figure>
   );

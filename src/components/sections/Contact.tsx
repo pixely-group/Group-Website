@@ -5,7 +5,6 @@ import { useEffect, useId, useRef, useState, type FormEvent } from "react";
 import DocLink from "@/components/ui/DocLink";
 import { Field, Verdict, boxClass, useEmailCheck, type Tone } from "@/components/ui/Field";
 import MagneticButton from "@/components/ui/MagneticButton";
-import { OFFICES } from "@/lib/company";
 import { TOPICS, onContactTopic, type TopicId } from "@/lib/contact";
 import { gsap } from "@/lib/gsap";
 
@@ -184,29 +183,6 @@ export default function Contact() {
             building it. Every message reaches the team, and we reply by email.
           </p>
 
-          <dl data-contact-fade className="mt-12 grid gap-y-6 border-t border-(--line) pt-8 text-[0.95rem]">
-            {/* One row per office that can be reached directly, under its
-                city, so an address is never read apart from its office. */}
-            {OFFICES.filter((o) => o.email || o.phone).map((o) => (
-              <div key={o.city}>
-                <dt className="type-label text-(--faint)">Write or call · {o.city}</dt>
-                {o.email && (
-                  <dd className="mt-2">
-                    <a href={`mailto:${o.email}`} data-cursor="link" className="transition-colors duration-300 hover:text-accent">
-                      {o.email}
-                    </a>
-                  </dd>
-                )}
-                {o.phone && (
-                  <dd className="mt-1">
-                    <a href={`tel:${o.phone.tel}`} data-cursor="link" className="type-mono transition-colors duration-300 hover:text-accent">
-                      {o.phone.display}
-                    </a>
-                  </dd>
-                )}
-              </div>
-            ))}
-          </dl>
         </div>
 
         <div data-contact-fade className="rounded-(--radius-panel) border border-(--line) bg-(--surface) p-6 sm:p-9">

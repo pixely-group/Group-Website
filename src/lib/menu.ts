@@ -87,14 +87,13 @@ export const MENU: MenuColumn[] = [
   {
     heading: "Contact",
     href: "#contact",
-    note: "Write to the team, or find an office.",
+    note: "Write to the team.",
     links: [
       { label: "Platform enquiry", href: topicHref("platform") },
       { label: "Developer access", href: "/developers" },
       { label: "Partnerships", href: topicHref("partnerships") },
       { label: "Press", href: topicHref("press") },
       { label: "Careers", href: topicHref("careers") },
-      { label: "Offices", href: "#offices" },
     ],
   },
   {
@@ -115,6 +114,6 @@ export const linkHref = (column: MenuColumn, link: MenuLink) =>
 
 /** The column a navigation item opens, matched on the section they share.
  *  Every item has one now, Contact included: its column lists the topics the
- *  contact form can be opened on, and the offices. */
+ *  contact form can be opened on. */
 export const columnFor = (href: string) =>
   MENU.find((column) => column.href === href);

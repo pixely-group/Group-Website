@@ -140,65 +140,6 @@ export default function Footer() {
           </nav>
         </div>
 
-        {/* The company and where it is. Written once, in lib/company, and
-            read here, on the About page and in the legal documents, so an
-            address is never right in one and stale in another. */}
-        <section id="offices" aria-labelledby="offices-heading" className="mt-16 border-t border-(--line) pt-10">
-          <h2 id="offices-heading" className="type-label mb-8 text-(--muted)">
-            Office
-          </h2>
-          <div className="grid gap-10 md:grid-cols-2 md:gap-16">
-            {OFFICES.map((office) => (
-              <address key={office.city} className="not-italic">
-                <p className="type-headline text-[1.5rem] leading-none">{office.city}</p>
-                <p className="type-label mt-3 text-(--fg)">{office.entity}</p>
-                <p className="mt-5 text-[0.9rem] leading-relaxed text-(--muted)">
-                  {office.address.map((line) => (
-                    <span key={line} className="block">
-                      {line}
-                    </span>
-                  ))}
-                </p>
-                <dl className="mt-5 space-y-2 border-t border-(--line) pt-4 text-[0.85rem]">
-                  <div className="flex gap-3">
-                    <dt className="type-label w-24 shrink-0 pt-px text-(--faint)">{office.registration.label}</dt>
-                    <dd className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                      <span className="type-mono text-(--muted)">
-                        {office.registration.href ? (
-                          <DocLink href={office.registration.href}>{office.registration.value}</DocLink>
-                        ) : (
-                          office.registration.value
-                        )}
-                      </span>
-                      {/* What the number registers, beside it. */}
-                      {office.note && <span className="type-label whitespace-nowrap text-(--faint)">{office.note}</span>}
-                    </dd>
-                  </div>
-                  {office.phone && (
-                    <div className="flex gap-3">
-                      <dt className="type-label w-24 shrink-0 pt-px text-(--faint)">Phone</dt>
-                      <dd>
-                        <a href={`tel:${office.phone.tel}`} data-cursor="link" className="type-mono text-(--muted) transition-colors duration-300 hover:text-accent">
-                          {office.phone.display}
-                        </a>
-                      </dd>
-                    </div>
-                  )}
-                  {office.email && (
-                    <div className="flex gap-3">
-                      <dt className="type-label w-24 shrink-0 pt-px text-(--faint)">Email</dt>
-                      <dd>
-                        <a href={`mailto:${office.email}`} data-cursor="link" className="text-(--muted) transition-colors duration-300 hover:text-accent">
-                          {office.email}
-                        </a>
-                      </dd>
-                    </div>
-                  )}
-                </dl>
-              </address>
-            ))}
-          </div>
-        </section>
 
         {/* Wordmark as a rule across the base of the page, ending on the
             brand's square full stop. The letters trace under the pointer;
@@ -214,7 +155,7 @@ export default function Footer() {
               claims a licence: none is held, and none is implied. */}
           <p className="type-label max-w-2xl leading-relaxed text-(--faint)">
             {OFFICES[0].entity} is a company registered in Algeria,
-            {" "}{OFFICES[0].registration.label} {OFFICES[0].registration.value}, at {OFFICES[0].address.slice(0, 3).join(", ")}.
+            {" "}{OFFICES[0].registration.label} {OFFICES[0].registration.value}.
             It operates this website. No payment, banking or financial services
             are provided through this website.
           </p>
@@ -246,7 +187,7 @@ export default function Footer() {
         </div>
 
         <p className="type-label mt-8 text-(--faint)">
-          © {new Date().getFullYear()} {OFFICES[0].entity}, {OFFICES[0].city}
+          © {new Date().getFullYear()} {OFFICES[0].entity}
         </p>
       </div>
     </footer>

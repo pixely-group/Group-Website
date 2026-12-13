@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 
-import Offices from "@/components/about/Offices";
 import CompanyCTA from "@/components/company/CompanyCTA";
 import CompanyHero from "@/components/company/CompanyHero";
 import {
@@ -109,17 +108,7 @@ export default function CareersPage() {
       </ServiceBand>
 
       <ServiceBand
-        index="03 — Where"
-        title="Algiers."
-        lede="SARL PIXELY is the company in Algeria, where the platform is
-          built, and it operates this website."
-        ground="bone"
-      >
-        <Offices />
-      </ServiceBand>
-
-      <ServiceBand
-        index="04 — Open applications"
+        index="03 — Open applications"
         title="How to write in."
         lede="There are no published openings at the moment, so every
           application is an open one. Four things make it easier to read."
@@ -148,7 +137,7 @@ export default function CareersPage() {
       </ServiceBand>
 
       <CompanyCTA
-        index="05 — Apply"
+        index="04 — Apply"
         titleLines={["Write", "to us"]}
         lede="Tell us what you build and where you would like to build it. The
           form opens on Careers."

@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 
 import AboutCTA from "@/components/about/AboutCTA";
 import AboutHero from "@/components/about/AboutHero";
-import Offices from "@/components/about/Offices";
 import Team from "@/components/about/Team";
 import { FOUNDED, TEAM } from "@/lib/company";
 import {
@@ -119,17 +118,7 @@ export default function AboutPage() {
         <Team />
       </ServiceBand>
 
-      <ServiceBand
-        index="04 — The company"
-        title="Algiers."
-        lede="SARL PIXELY is the company in Algeria, where the platform is
-          built, and it operates this website."
-        ground="bone"
-      >
-        <Offices />
-      </ServiceBand>
-
-      <AboutCTA index="05 — Get in touch" />
+      <AboutCTA index="04 — Get in touch" />
     </ServiceShell>
   );
 }

@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 
-import Offices from "@/components/about/Offices";
 import Boilerplate from "@/components/company/Boilerplate";
 import BrandMark from "@/components/company/BrandMark";
 import CompanyCTA from "@/components/company/CompanyCTA";
@@ -54,18 +53,7 @@ export default function PressPage() {
       </ServiceBand>
 
       <ServiceBand
-        index="02 — The company"
-        title="One company, one name."
-        lede="SARL PIXELY is the company in Algeria, where the platform is
-          built, and it operates this website. Registration details are as
-          the register records them."
-        ground="ink"
-      >
-        <Offices />
-      </ServiceBand>
-
-      <ServiceBand
-        index="03 — The name and the mark"
+        index="02 — The name and the mark"
         title="Pixely, with a full stop."
         lede="The wordmark is the name in capitals, closed by the brand's full
           stop, a square on the baseline. For the mark in a format you can
@@ -94,7 +82,7 @@ export default function PressPage() {
       </ServiceBand>
 
       <CompanyCTA
-        index="04 — Media enquiries"
+        index="03 — Media enquiries"
         titleLines={["Talk", "to us"]}
         lede="For interviews, briefings and anything this page does not answer,
           write to contact@pixely.uk or use the contact form, which opens on
